@@ -1,24 +1,38 @@
 {
-  "updated": "2026-10-20",
+  "updated": "2026-11-22",
   "now": {
     "building": [
-      "BINV — 아이디어와 실험을 공개하는 개인 운영체계",
-      "BINV 콘텐츠 — 실제 제작과 실험을 기록하기"
+      "BINV — 최근 작업을 Now·Idea Bank·Notes에 연결하기",
+      "반복 업무 자동화 — 입력에서 확인·저장까지의 흐름 다듬기"
     ],
     "learning": [
-      "GitHub와 Cloudflare로 사이트 운영하기",
-      "AI로 반복 업무 줄이기"
+      "문서 입력값과 최종 양식을 분리하는 방법",
+      "로컬 미리보기와 배포 환경에서 각각 확인할 것"
     ],
     "thinking": [
-      "직함 없이 신뢰를 쌓는 개인 브랜드",
-      "일과 아이디어를 구조화하는 방식"
+      "한 번 입력한 내용을 여러 보고 양식에 어떻게 재사용할까?",
+      "자동으로 채운 값은 어느 시점에 사람이 확인해야 할까?"
     ],
     "creating": [
-      "BINV NOTES 짧은 글",
-      "BINV 홈페이지를 구성한 판단과 과정"
+      "입력부터 저장까지 점검할 항목 정리",
+      "공통 입력과 양식별 항목을 나누는 보고서 예시"
     ]
   },
   "notes": [
+    {
+      "slug": "building-document-tools-with-a-review-step",
+      "title": "저장하기 전, 한 번 더 볼 수 있게",
+      "date": "2026-11-22",
+      "series": "BUILD",
+      "summary": "영수증 정리와 검수 조서 앱을 만들며, 입력·검토·저장의 흐름을 어떻게 나눴는지 기록했다."
+    },
+    {
+      "slug": "one-input-several-report-formats",
+      "title": "같은 내용을 세 번 적을 때",
+      "date": "2026-11-22",
+      "series": "WORK",
+      "summary": "한 달 치 업무를 여러 보고 양식에 옮기며, 한 번만 모을 정보와 양식마다 따로 쓸 내용을 정리했다."
+    },
     {
       "slug": "music-from-lyrics-to-release",
       "title": "내가 쓴 가사에 재생 버튼이 생겼다",
@@ -43,6 +57,36 @@
   ],
   "ideas": [
     {
+      "title": "영수증 정리 앱",
+      "status": "built",
+      "note": "여러 장의 사진에서 항목을 읽고, 값을 확인·수정한 뒤 저장하는 앱.",
+      "tags": [
+        "AI",
+        "Automation"
+      ],
+      "link": "/notes?n=building-document-tools-with-a-review-step"
+    },
+    {
+      "title": "물품검수조서 앱",
+      "status": "built",
+      "note": "검수 내용을 기존 조서 양식에 채우고, 사진과 직접 그린 서명을 함께 남기는 앱.",
+      "tags": [
+        "Forms",
+        "Automation"
+      ],
+      "link": "/notes?n=building-document-tools-with-a-review-step"
+    },
+    {
+      "title": "한 번 입력하는 월간보고",
+      "status": "growing",
+      "note": "공통 항목을 한 번 모으고 보고 양식별로 필요한 내용을 덧붙이는 방식. 가상 데이터로 먼저 맞춰볼 계획.",
+      "tags": [
+        "Work",
+        "Forms"
+      ],
+      "link": "/notes?n=one-input-several-report-formats"
+    },
+    {
       "title": "BINV 브랜드 아이덴티티",
       "status": "built",
       "note": "이름, 슬로건, 워드마크, 파란 지평선 한 줄.",
@@ -59,16 +103,18 @@
       "tags": [
         "BINV",
         "Web"
-      ]
+      ],
+      "link": "/notes?n=building-binv-around-the-present"
     },
     {
       "title": "Idea Bank",
-      "status": "building",
-      "note": "아이디어가 씨앗에서 완성까지 자라는 과정을 공개하는 페이지.",
+      "status": "built",
+      "note": "Seed부터 Built까지 아이디어의 현재 단계를 공개하는 페이지.",
       "tags": [
         "BINV",
         "Web"
-      ]
+      ],
+      "link": "/notes?n=building-binv-around-the-present"
     },
     {
       "title": "BINV 콘텐츠 시스템",
