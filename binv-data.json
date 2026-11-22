@@ -1,21 +1,17 @@
 {
-  "updated": "2026-10-20",
+  "updated": "2026-11-22",
   "now": {
     "building": [
-      "BINV — 아이디어와 실험을 공개하는 개인 운영체계",
-      "BINV 콘텐츠 — 실제 제작과 실험을 기록하기"
+      "BINV — 최근 작업을 Now·Idea Bank·Notes에 연결하기"
     ],
     "learning": [
-      "GitHub와 Cloudflare로 사이트 운영하기",
-      "AI로 반복 업무 줄이기"
+      "로컬 미리보기와 배포 환경에서 각각 확인할 것"
     ],
     "thinking": [
-      "직함 없이 신뢰를 쌓는 개인 브랜드",
-      "일과 아이디어를 구조화하는 방식"
+      "자동으로 채운 값은 어느 시점에 사람이 확인해야 할까?"
     ],
     "creating": [
-      "BINV NOTES 짧은 글",
-      "BINV 홈페이지를 구성한 판단과 과정"
+      "입력부터 저장까지 점검할 항목 정리"
     ]
   },
   "notes": [
@@ -59,16 +55,18 @@
       "tags": [
         "BINV",
         "Web"
-      ]
+      ],
+      "link": "/notes?n=building-binv-around-the-present"
     },
     {
       "title": "Idea Bank",
-      "status": "building",
-      "note": "아이디어가 씨앗에서 완성까지 자라는 과정을 공개하는 페이지.",
+      "status": "built",
+      "note": "Seed부터 Built까지 아이디어의 현재 단계를 공개하는 페이지.",
       "tags": [
         "BINV",
         "Web"
-      ]
+      ],
+      "link": "/notes?n=building-binv-around-the-present"
     },
     {
       "title": "BINV 콘텐츠 시스템",
