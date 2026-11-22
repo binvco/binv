@@ -40,6 +40,7 @@
   .body h3 { font-size: 1.125rem; font-weight: 700; margin-top: 2rem; }
   .body strong { color: var(--ink); font-weight: 700; }
   .body a { color: var(--blue-soft); }
+  .body a[href="#report-demo"] { text-decoration: underline; text-underline-offset: 0.18em; }
   .body ul, .body ol { padding-left: 1.4rem; }
   .body li + li { margin-top: 0.4rem; }
   .body blockquote { border-left: 2px solid var(--blue); padding: 0.25rem 0 0.25rem 1.25rem; font-family: var(--display); font-weight: 300; font-size: 1.25rem; line-height: 1.5; }
@@ -49,9 +50,35 @@
   .back { display: inline-block; margin-top: 4rem; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
   .back:hover, .back:focus-visible { color: var(--ink); border-color: var(--blue); }
 
+  .report-demo { margin-top: 3rem; padding: 1.5rem; border: 1px solid var(--line);
+    border-radius: var(--radius); background: var(--surface); scroll-margin-top: 1.5rem; }
+  .report-demo h2 { font-size: 1.375rem; font-weight: 600; line-height: 1.4; }
+  .report-demo > p { margin-top: 0.5rem; color: var(--muted); }
+  .report-demo .report-input { display: flex; flex-wrap: wrap; align-items: center;
+    gap: 0.75rem 1rem; margin-block: 1.5rem; }
+  .report-demo label { font-weight: 600; }
+  .report-demo select { min-height: 44px; max-width: 100%; padding: 0.5rem 0.75rem;
+    border: 1px solid var(--muted); border-radius: 8px; background: var(--bg);
+    color: var(--ink); color-scheme: dark; font: inherit; }
+  .report-demo select:hover { border-color: var(--blue-soft); }
+  .report-demo select:focus-visible { outline: 2px solid var(--blue-soft); outline-offset: 4px; }
+  .report-preview { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: 0.25rem 1rem; padding-top: 1rem; padding-bottom: 1rem; border-top: 1px solid var(--line); }
+  .report-preview:last-of-type { padding-bottom: 0; }
+  .report-preview h3 { font-size: 0.875rem; font-weight: 600; color: var(--muted); }
+  .report-preview .report-detail { color: var(--muted); font-size: 0.875rem; }
+  .report-preview [data-report-date] { color: var(--blue-soft); font-variant-numeric: tabular-nums; }
+  .report-preview ol { list-style: none; }
+  .report-preview li + li { margin-top: 0.375rem; }
+  .report-demo .report-status { position: absolute; width: 1px; height: 1px;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
   @media (max-width: 640px) {
     .list a { grid-template-columns: 1fr; gap: 0.25rem; }
     .list .meta b { display: inline; margin-right: 0.75rem; }
+  }
+  @media (max-width: 480px) {
+    .report-preview { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
 <link rel="stylesheet" href="/redesign.css">
@@ -71,6 +98,44 @@
 <main class="wrap" id="main">
   <p class="notice" id="notice" hidden>지금은 내용을 불러오지 못했어요. 잠시 후 새로고침해 주세요.</p>
 </main>
+
+<template id="report-demo-template">
+  <section class="report-demo" id="report-demo" aria-labelledby="report-demo-title">
+    <h2 id="report-demo-title">한 번 입력하고 세 양식으로 보기</h2>
+    <p>가상 교육 일정의 날짜를 바꿔 보세요. 세 양식의 날짜와 일정표의 순서가 함께 바뀝니다.</p>
+
+    <div class="report-input">
+      <label for="report-date">자료 정리 교육 날짜</label>
+      <select id="report-date">
+        <option value="2026-11-10">11월 10일</option>
+        <option value="2026-11-12">11월 12일</option>
+      </select>
+    </div>
+
+    <section class="report-preview">
+      <h3>회의자료</h3>
+      <div>
+        <p>자료 정리 교육 · <time data-report-date></time> 14:00</p>
+        <p class="report-detail">논의할 사항 — 실습 자료 배포 방식 결정</p>
+      </div>
+    </section>
+    <section class="report-preview">
+      <h3>요약보고</h3>
+      <div>
+        <p><time data-report-date></time> 자료 정리 교육 진행 예정</p>
+        <p class="report-detail">후속 조치 — 교육 후 실습 자료 공유</p>
+      </div>
+    </section>
+    <section class="report-preview">
+      <h3>일정표</h3>
+      <ol>
+        <li data-movable-event><time data-report-date></time> 14:00 · 자료 정리 교육</li>
+        <li data-fixed-event><time datetime="2026-11-11T10:00">11월 11일</time> 10:00 · 운영 점검</li>
+      </ol>
+    </section>
+    <p class="report-status" role="status"></p>
+  </section>
+</template>
 
 <footer>
   <div class="wrap">
@@ -115,6 +180,33 @@
     main.append(ul);
   }
 
+  function createReportDemo() {
+    const demo = document.getElementById("report-demo-template").content.firstElementChild.cloneNode(true);
+    const date = demo.querySelector("select");
+    const dates = demo.querySelectorAll("[data-report-date]");
+    const education = demo.querySelector("[data-movable-event]");
+    const check = demo.querySelector("[data-fixed-event]");
+    const checkDate = check.querySelector("time").dateTime.slice(0, 10);
+    const status = demo.querySelector(".report-status");
+
+    function renderReports() {
+      const label = date.selectedOptions[0].textContent;
+      dates.forEach(time => {
+        time.dateTime = date.value;
+        time.textContent = label;
+      });
+      if (date.value < checkDate) check.before(education);
+      else check.after(education);
+      return label;
+    }
+
+    date.addEventListener("change", () => {
+      status.textContent = `세 양식의 교육 날짜를 ${renderReports()}로 갱신했습니다.`;
+    });
+    renderReports();
+    return demo;
+  }
+
   function renderNote(n, md) {
     document.title = n.title + " — BINV";
     const art = el("article", "note");
@@ -126,9 +218,12 @@
     const body = el("div", "body");
     body.innerHTML = DOMPurify.sanitize(marked.parse(md));
     art.append(body);
+    const demo = n.slug === "one-input-several-report-formats" ? createReportDemo() : null;
+    if (demo) art.append(demo);
     const back = el("a", "back", "모든 기록 보기"); back.href = "/notes";
     art.append(back);
     main.append(art);
+    if (demo && location.hash === "#report-demo") demo.scrollIntoView();
   }
 
   fetch("/binv-data.json", { cache: "no-cache" })
