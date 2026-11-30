@@ -149,5 +149,23 @@
         "Productivity"
       ]
     }
+  ],
+  "music": [
+    {
+      "title": "네 바보입니다",
+      "subtitle": "Yes, Four Fools · ver. Friend",
+      "videoId": "xegZormTrEU"
+    },
+    {
+      "title": "널 떠올리면 별",
+      "subtitle": "A Star When I Think of You",
+      "videoId": "2b_e_Eg4esU"
+    },
+    {
+      "title": "주황불",
+      "subtitle": "Amber Light",
+      "videoId": "yRGt11etyy4",
+      "thumbnail": "/music-amber-thumbnail.jpg"
+    }
   ]
 }
