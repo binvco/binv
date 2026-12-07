@@ -40,3 +40,20 @@ and playable releases, not every paragraph. Avoid decorative dots, generic AI
 gradients, gold accents, serif rebranding, excessive cards and arrow-suffixed links.
 Provide visible keyboard focus, respect reduced-motion preferences and check
 320px, 390px, 768px and desktop widths after visual changes.
+
+## Motion layer (Magic UI adaptation)
+
+Added on 2026-12-08: magic.css and magic.js, vanilla HTML/CSS/JS adaptations of
+four Magic UI patterns (https://magicui.design, MIT). No React, Tailwind or
+build step; the site stays static.
+
+- Blur Fade: headings, Now items, notes, releases and idea stages fade in on scroll.
+- Number Ticker: Idea Bank counts rise from 0 after binv-data.json loads.
+- Border Beam: one thin blue light circles the current-work panel.
+- Magic Card: release borders light up under the pointer; surfaces stay flat.
+- Horizon beam: a short light travels along the blue horizon in the hero.
+
+Light appears only as one-pixel blue lines, never as glow. Hidden states exist
+only under html.mu, which the head script sets when motion is allowed; timers
+reveal content and final numbers even if animation frames never run.
+prefers-reduced-motion turns every effect off.
