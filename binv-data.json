@@ -1,24 +1,45 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-13",
   "now": {
     "building": [
-      "BINV — 최근 작업을 Now·Idea Bank·Notes에 연결하기",
-      "반복 업무 자동화 — 입력에서 확인·저장까지의 흐름 다듬기"
+      "BINV YouTube — 만든 과정을 영상으로 옮길 첫 4편 준비",
+      "세 PC에서 같은 AI 작업실 쓰기 — 점검 결과를 한 표로 모으기"
     ],
     "learning": [
-      "문서 입력값과 최종 양식을 분리하는 방법",
-      "로컬 미리보기와 배포 환경에서 각각 확인할 것"
+      "반응이 멈춘 영상은 첫 장면부터 다시 보기",
+      "AI 도우미에게 주는 맥락을 사실·해석·제안으로 나눠 적기"
     ],
     "thinking": [
-      "한 번 입력한 내용을 여러 보고 양식에 어떻게 재사용할까?",
-      "자동으로 채운 값은 어느 시점에 사람이 확인해야 할까?"
+      "관리하는 시간이 만드는 시간보다 길어지지 않으려면?",
+      "포트폴리오로 보여줄 대표작 세 개는 무엇이 될까?"
     ],
     "creating": [
-      "입력부터 저장까지 점검할 항목 정리",
-      "공통 입력과 양식별 항목을 나누는 보고서 예시"
+      "영수증 앱 제작기 영상 — 가상 데이터와 스토리보드",
+      "릴스 배경음악을 싱글로 내기 위한 등록 자료"
     ]
   },
   "notes": [
+    {
+      "slug": "after-posting-reedit",
+      "title": "올린 다음에 다시 만든 것들",
+      "date": "2026-12-12",
+      "series": "BUILD",
+      "summary": "반응이 멈춘 릴스를 첫 장면부터 다시 만들고, 채널마다 다시 승인받고, 자동 업로드로 서두르다 막힌 기록."
+    },
+    {
+      "slug": "one-map-for-ai-helpers",
+      "title": "AI 도우미에게 지도 한 장을 건넸다",
+      "date": "2026-12-05",
+      "series": "LAB",
+      "summary": "서로 다른 말을 하던 지침 문서를 모아 핸드북 한 장으로. 결정에는 날짜를, 요약에는 사실과 해석의 구분을 붙였다."
+    },
+    {
+      "slug": "one-workbench-on-three-pcs",
+      "title": "PC 세 대에서 같은 작업실을 쓰기까지",
+      "date": "2026-12-03",
+      "series": "BUILD",
+      "summary": "GitHub는 텍스트 두뇌, Drive는 창고, 로컬은 작업대. 받아오기는 자동, 올리기는 말할 때만."
+    },
     {
       "slug": "four-reels-in-one-night",
       "title": "뾰리 계정을 다시 움직이려고 릴스 네 편을 만들었다",
@@ -63,6 +84,35 @@
     }
   ],
   "ideas": [
+    {
+      "title": "BINV YouTube 제작기",
+      "status": "growing",
+      "note": "Notes에 남긴 작업을 짧은 영상으로. 영수증 앱, 가사에서 발매까지, 검수 조서 앱, 홈페이지 순서로 첫 4편을 기획했다.",
+      "tags": [
+        "YouTube",
+        "Content"
+      ]
+    },
+    {
+      "title": "BINV 핸드북",
+      "status": "built",
+      "note": "AI 도우미가 BINV 작업을 시작할 때 먼저 읽는 지도. 결정 기록, 문서 우선순위, 반복되는 판단.",
+      "tags": [
+        "AI",
+        "BINV"
+      ],
+      "link": "/notes?n=one-map-for-ai-helpers"
+    },
+    {
+      "title": "세 PC 공용 AI 작업실",
+      "status": "built",
+      "note": "규칙과 기록은 GitHub, 큰 파일은 Drive, 작업은 로컬에서. 세션을 열면 최신 기록을 받아오고, 점검은 한 줄로.",
+      "tags": [
+        "AI",
+        "Workflow"
+      ],
+      "link": "/notes?n=one-workbench-on-three-pcs"
+    },
     {
       "title": "영수증 정리 앱",
       "status": "built",
