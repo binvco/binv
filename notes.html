@@ -158,7 +158,17 @@
   }
   function fail() { document.getElementById("notice").hidden = false; }
 
+  // 검색용 정보. 모든 글이 이 HTML 하나를 쓰므로 대표 주소는 <head>에 고정하지 않고 여기서 하나만 넣는다.
+  // 주소는 sitemap.xml과 똑같이 쓴다.
+  function headTag(tag, attrs) {
+    const e = document.createElement(tag);
+    Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
+    document.head.append(e);
+  }
+  function setCanonical(path) { headTag("link", { rel: "canonical", href: "https://binv.ai" + path }); }
+
   function renderList(notes) {
+    setCanonical("/notes");
     const head = el("div", "head");
     head.append(el("h1", "", "Notes"));
     const hz = el("div", "horizon"); hz.setAttribute("aria-hidden", "true"); head.append(hz);
@@ -209,6 +219,8 @@
 
   function renderNote(n, md) {
     document.title = n.title + " — BINV";
+    setCanonical("/notes?n=" + encodeURIComponent(n.slug));
+    if (n.summary) document.querySelector('meta[name="description"]').content = n.summary;
     const art = el("article", "note");
     art.style.paddingTop = "clamp(3rem, 8vw, 5rem)";
     const meta = el("p", "meta");
@@ -233,7 +245,7 @@
         .slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
       if (!slug) return renderList(notes);
       const n = notes.find(x => x.slug === slug);
-      if (!n) { main.append(el("p", "notice", "찾는 기록이 없어요.")); return; }
+      if (!n) { headTag("meta", { name: "robots", content: "noindex" }); main.append(el("p", "notice", "찾는 기록이 없어요.")); return; }
       return fetch("/posts/" + encodeURIComponent(n.slug) + ".md", { cache: "no-cache" })
         .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
         .then(md => renderNote(n, md));
