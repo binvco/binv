@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI와 함께 쓰는 작업실 — BINV</title>
+<meta name="description" content="AI도 읽을 수 있는 작업실을 만들고, 깨질 때마다 고친 기록. 지도 한 장과 자료를 두는 세 곳, 다음에도 쓸 판단.">
+<meta property="og:title" content="AI와 함께 쓰는 작업실 — BINV">
+<meta property="og:description" content="AI도 읽을 수 있는 작업실을 만들고, 깨질 때마다 고친 기록.">
+<meta property="og:url" content="https://binv.ai/workbench">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BINV">
+<meta property="og:image" content="https://binv.ai/binv-header.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070A12">
+<link rel="canonical" href="https://binv.ai/workbench">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/redesign.css">
+<link rel="stylesheet" href="/linear.css">
+<style>
+  .wb-head { padding-block: 72px 64px; }
+  .wb-head h1 { font-size: clamp(2.125rem, 4.8vw, 4.25rem); font-weight: 600; line-height: 1.25; letter-spacing: -.045em; }
+  .wb-head p { margin-top: 28px; max-width: 32em; font-size: 1.125rem; line-height: 1.8; color: var(--muted); }
+  .wb-section { padding-block: 0 96px; }
+  .wb-section h2, .wb-story h2 { font-size: clamp(1.75rem, 2.5vw, 2rem); font-weight: 600; line-height: 1.4; letter-spacing: -.035em; }
+
+  /* 작업실 그림 */
+  .plan { margin-top: 40px; }
+  .plan h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.4; letter-spacing: -.025em; }
+  .plan p { color: var(--muted); line-height: 1.75; text-wrap: balance; }
+  .plan-map { border: 1px solid var(--blue); border-radius: var(--radius); background: var(--surface); padding: 28px 32px; display: grid; grid-template-columns: 1fr 1.6fr; gap: 8px 9%; align-items: baseline; }
+  .plan-map h3 { color: var(--blue-soft); }
+  .plan-rooms { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .plan-rooms li { position: relative; margin-top: 40px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); padding: 24px; }
+  .plan-rooms li::before { content: ""; position: absolute; left: 50%; top: -41px; height: 40px; width: 1px; background: var(--blue); }
+  .plan-rooms .why { color: var(--ink); margin-top: 12px; }
+  .plan-rooms p + p { margin-top: 4px; }
+  .plan .plan-flow { margin-top: 28px; color: var(--ink); font-size: 1.125rem; font-weight: 500; line-height: 1.7; }
+
+  /* 깨졌던 일 */
+  .wb-story { background: #eceeeb; color: #1f252d; padding-block: 96px; }
+  .wb-story .wrap { display: grid; grid-template-columns: 1fr 1.6fr; gap: 32px 9%; }
+  .wb-story .when { font-size: .8125rem; font-weight: 500; color: #345b9d; margin-bottom: 16px; }
+  .wb-story .text p { color: #3c4852; line-height: 1.85; max-width: 38em; }
+  .wb-story .text p + p { margin-top: 20px; }
+  .wb-story blockquote { margin: 0 0 28px; padding-bottom: 28px; border-bottom: 1px solid #cbd1cc; font-size: 1.375rem; font-weight: 500; line-height: 1.6; letter-spacing: -.02em; }
+  .wb-story del { text-decoration: line-through; text-decoration-color: #345b9d; text-decoration-thickness: 1px; }
+
+  /* 판단 */
+  .wb-after { padding-top: 96px; }
+  .calls { list-style: none; margin-top: 32px; border-top: 1px solid var(--line); }
+  .calls li { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 9%; padding-block: 28px; border-bottom: 1px solid var(--line); }
+  .calls h3 { font-size: 1.25rem; font-weight: 500; line-height: 1.6; letter-spacing: -.02em; }
+  .calls p { color: var(--muted); line-height: 1.8; }
+
+  .more { list-style: none; margin-top: 24px; }
+  .more a { display: block; padding-block: 16px; border-bottom: 1px solid var(--line); font-size: 1.125rem; font-weight: 500; }
+  .more a:hover { color: var(--blue-soft); }
+  .more time, .checked { font-size: .8125rem; color: var(--muted); font-weight: 400; }
+  .more time { display: block; }
+  .checked { margin-top: 32px; }
+  .wb-section + footer, main + footer { margin-top: 0; }
+
+  @media (max-width: 760px) {
+    .wb-head { padding-block: 48px 44px; }
+    .wb-head p { font-size: 1rem; margin-top: 20px; }
+    .wb-section { padding-bottom: 64px; }
+    .wb-story { padding-block: 64px; }
+    .wb-after { padding-top: 64px; }
+    .plan { margin-top: 28px; }
+    .plan-map, .wb-story .wrap, .calls li { grid-template-columns: 1fr; }
+    .plan-map { padding: 24px; }
+    .plan-rooms { grid-template-columns: 1fr; gap: 0; }
+    .plan-rooms li { margin-top: 24px; }
+    .plan-rooms li::before { height: 24px; top: -25px; left: 32px; }
+    .wb-story blockquote { font-size: 1.25rem; }
+  }
+</style>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="mark" href="/"><img src="/binv-profile.jpg" alt="" width="36" height="36">BINV</a>
+  <nav aria-label="사이트 메뉴">
+    <a href="/now">Now</a>
+    <a href="/ideas">Ideas</a>
+    <a href="/notes">Notes</a>
+    <a href="/#music">Music</a>
+  </nav>
+</header>
+
+<main>
+  <header class="wrap wb-head">
+    <h1>AI와 함께 쓰는 작업실</h1>
+    <p>새 대화를 열 때마다 처음 10분은 설명이었다.<br>그래서 AI도 읽을 수 있는 작업실을 만들었다.<br>쓰다가 깨지면 고친다.</p>
+  </header>
+
+  <section class="wrap wb-section" aria-labelledby="plan-title">
+    <h2 id="plan-title">지도 한 장, 자료를 두는 세 곳</h2>
+    <div class="plan">
+      <div class="plan-map">
+        <h3>지도</h3>
+        <p>AI가 일을 시작하기 전에 먼저 읽는다. 지금까지 내린 결정과, 문서끼리 말이 다를 때 무엇을 따를지 적혀 있다.</p>
+      </div>
+      <ul class="plan-rooms">
+        <li><h3>기록장</h3><p class="why">고친 이력이 남아야 하는 글</p><p>작업 규칙, 메모, 자막 원고</p></li>
+        <li><h3>창고</h3><p class="why">폰에서도 바로 열 큰 파일</p><p>완성한 영상, 표지</p></li>
+        <li><h3>작업대</h3><p class="why">지금 만들고 있는 파일</p><p>빠르게 열고 고쳐야 하는 것</p></li>
+      </ul>
+      <p class="plan-flow">받아오기는 자동으로, 올리기는 내가 말할 때만.</p>
+    </div>
+  </section>
+
+  <section class="wb-story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div>
+        <p class="when"><time datetime="2026-12-05">2026-12-05</time>에 고친 일</p>
+        <h2 id="story-title">음악을 만들고 있는데, AI는 음악 이야기를 꺼내지 않았다</h2>
+      </div>
+      <div class="text">
+        <blockquote><del>이 프로젝트에서는 음악을 다루지 않는다</del></blockquote>
+        <p>예전에 적어 둔 이 문장이 여러 문서에 남아 있었다. 실제로는 곡을 만들고 발매까지 하고 있었다.</p>
+        <p>문장을 네 군데에서 지우고, 바뀐 결정을 날짜와 함께 적었다. 흩어져 있던 내용은 지도 한 장으로 모았다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap wb-section wb-after" aria-labelledby="calls-title">
+    <h2 id="calls-title">다음에도 쓸 판단</h2>
+    <ul class="calls">
+      <li><h3>새로 쓰기 전에 어긋난 곳부터 찾는다</h3><p>결정에는 날짜와 출처를 붙인다. 왜 그렇게 정했는지 다시 묻지 않아도 된다.</p></li>
+      <li><h3>자료마다 집을 정한다</h3><p>고친 이력이 필요한지, 폰에서 열려야 하는지, 빨라야 하는지로 나눈다.</p></li>
+      <li><h3>되돌리기 쉬운 일은 자동으로, 퍼지는 일은 사람이 말할 때 한다</h3><p>받아오기는 실수해도 잃을 게 없다. 올리기는 한 번 나가면 다른 PC까지 퍼진다.</p></li>
+    </ul>
+  </section>
+
+  <section class="wrap wb-section" aria-labelledby="more-title">
+    <h2 id="more-title">만든 과정 읽기</h2>
+    <ul class="more">
+      <li><a href="/notes?n=one-map-for-ai-helpers"><time datetime="2026-12-05">2026-12-05</time>AI 도우미에게 지도 한 장을 건넸다</a></li>
+      <li><a href="/notes?n=one-workbench-on-three-pcs"><time datetime="2026-12-03">2026-12-03</time>PC 세 대에서 같은 작업실을 쓰기까지</a></li>
+    </ul>
+    <p class="checked">확인한 날짜 <time datetime="2026-12-23">2026-12-23</time></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>BINV — Build Ideas. Nurture Vision.</span>
+    <a href="mailto:hello@binv.ai">hello@binv.ai</a>
+  </div>
+</footer>
+</body>
+</html>
