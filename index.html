@@ -101,11 +101,19 @@ fetch('/binv-data.json', {cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.sta
  const make=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;};
  const releases = document.getElementById('music-releases');
  const releaseTemplate = document.getElementById('music-release');
- for (const { title, subtitle, videoId, thumbnail } of data.music ?? []) {
+ for (const { title, subtitle, videoId, thumbnail, kind } of data.music ?? []) {
   const card = releaseTemplate.content.firstElementChild.cloneNode(true);
-  card.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId);
-  card.setAttribute('aria-label', [title, subtitle, '유튜브에서 가사 영상 보기, 새 창'].filter(Boolean).join(' · '));
-  card.querySelector('img').src = thumbnail ?? 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/mqdefault.jpg';
+  const action = !videoId ? '음원만 발매' : kind === 'audio' ? '유튜브에서 음원 듣기' : '가사 영상 보기';
+  card.querySelector('p').textContent = action;
+  if (videoId) {
+   card.href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(videoId);
+   card.setAttribute('aria-label', [title, subtitle, kind === 'audio' ? '유튜브에서 음원 듣기, 새 창' : '유튜브에서 가사 영상 보기, 새 창'].filter(Boolean).join(' · '));
+   card.querySelector('img').src = thumbnail ?? 'https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/mqdefault.jpg';
+  } else {
+   // 확인된 영상이 없는 곡: 링크 없이 제목만 보여준다.
+   card.removeAttribute('target');card.removeAttribute('rel');
+   card.querySelector('.release-play').remove();card.querySelector('img').src = '/binv-header.jpg';
+  }
   const heading = card.querySelector('h3');
   heading.textContent = title;
   if (subtitle) heading.append(make('span', subtitle));
