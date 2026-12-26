@@ -8,9 +8,10 @@
 ## 페이지
 
 - [Home](https://binv.ai/): BINV 소개와 Now·Notes·Idea Bank·Music 요약
+- [Workbench](https://binv.ai/workbench): AI와 함께 쓰는 작업실 — BIN이 AI와 일하는 방식을 정리한 대표 페이지. 지도 한 장과 자료를 두는 세 곳, 깨질 때마다 고친 기록
 - [Now](https://binv.ai/now): 지금 만들고, 배우고, 생각하고 있는 것
 - [Ideas](https://binv.ai/ideas): Idea Bank — 아이디어가 Seed → Growing → Building → Built로 자라는 과정
-- [Notes](https://binv.ai/notes): BUILD·LAB·NOTES·WORK 시리즈 기록 (Season 1: 2026년 10월 14일 시작, 매주 수·일)
+- [Notes](https://binv.ai/notes): BUILD·LAB·NOTES·WORK 시리즈 기록 — 생각, 실험, 만드는 과정과 그 안에서 내린 판단
 - [binv-data.json](https://binv.ai/binv-data.json): Now·Notes·Ideas의 원본 데이터 (JSON)
 
 ## Music
