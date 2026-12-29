@@ -9,98 +9,103 @@
 <meta property="og:description" content="BIN이 쓴 가사에서 시작한 음악">
 <meta property="og:image" content="https://binv.ai/binv-header.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#070A12">
+<meta name="theme-color" content="#efc862">
 <link rel="canonical" href="https://binv.ai/music">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="/site.css">
-<link rel="stylesheet" href="/redesign.css"><link rel="stylesheet" href="/linear.css">
+<link rel="preload" as="image" href="/music-covers/f97QDjUDr5g.webp">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
 <style>
-body{background:#f9fafc;color:#14233b;word-break:keep-all}main{padding-bottom:60px}a,button{touch-action:manipulation}button{cursor:pointer;font:inherit}button:focus-visible,a:focus-visible{outline:3px solid #618ef9;outline-offset:4px}
-.album{margin:30px auto 54px;background:radial-gradient(ellipse at 80% 110%,#346cb7,transparent 52%),linear-gradient(120deg,#071227,#112852);border-radius:14px;color:white;position:relative;isolation:isolate;overflow:hidden;padding:clamp(26px,5vw,72px)}
-.album .eyeline,.caps{font:600 12px/1.5 Arial,sans-serif;letter-spacing:.16em;color:#b6d4ff}
-.album h1{font-size:clamp(30px,4.8vw,66px);letter-spacing:-.055em;line-height:1.25;margin:20px 0 12px;color:white;max-width:65%}
-.album p{color:#deebff;font-size:17px;margin:0 0 34px;line-height:1.7}
-.album .play{display:inline-block;border-radius:40px;padding:15px 23px;background:white;color:#172b4d;font-weight:650;text-decoration:none}
-.album .next{display:inline-block;margin:12px 0 12px 20px;color:#fff;text-decoration:underline;text-underline-offset:5px}
-.vinyl{width:43%;aspect-ratio:1;position:absolute;right:-4%;top:50%;transform:translateY(-50%);border-radius:50%;z-index:-1;background:repeating-radial-gradient(circle,transparent 0 3px,#a3c9ff24 3px 4px),conic-gradient(from 20deg,#081129,#5985bc,#0d1c38 22%,#040c1d 40%,#3b6096 56%,#10223d 69%,#040b19 90%,#081129);box-shadow:0 14px 50px #02081599;border:2px solid #829ed755}
-.vinyl:before{content:"BINV";position:absolute;inset:32%;display:grid;place-items:start center;padding-top:6%;font:600 clamp(10px,1.2vw,18px) Arial;letter-spacing:.15em;border-radius:50%;background:radial-gradient(circle,#14233b 0 5%,#bcdafe 6%,#87b4f5 70%);color:#10254d}
-.library{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:24px}.library h2{font-size:30px;letter-spacing:-.04em;margin:0}.library small{color:#43659e;font-size:17px}
-.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{background:transparent;color:#42526d;padding:10px 15px;border:1px solid #cbd5e5;border-radius:30px;font-size:14px}.tabs [aria-pressed=true]{background:#162c50;color:white;border-color:#162c50}
-.track{display:grid;grid-template-columns:126px 1fr auto auto;gap:24px;align-items:center;border-top:1px solid #dce2ec;padding:17px 0;scroll-margin-top:110px}
-.track:target{background:#e6effe}.track[hidden]{display:none}.track img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#14233b}.track a{text-decoration:none;color:inherit}.track strong{font-size:20px;font-weight:650;letter-spacing:-.025em}.track time,.track small{display:block;font-size:14px;color:#536581;line-height:1.6}.track small{margin-top:4px}.track .listen{font-size:15px;color:#254e93;font-weight:600}.track a:hover,.tail a:hover{text-decoration:underline}.track button{border:0;background:none;color:#405576;font-size:14px;padding:12px 6px}
-.tail{border-top:2px solid #14233b;display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;padding:32px 0}.tail a{color:#234e95}
-@media(max-width:760px){.album{margin:20px auto 36px;padding:26px 20px}.album h1{max-width:78%;font-size:clamp(26px,6.3vw,38px)}.album p{font-size:15px;max-width:72%;margin-bottom:25px}.vinyl{width:60%;right:-30%;top:35%}.album .next{display:block;width:fit-content;margin:19px 0 0;font-size:14px}.album .play{font-size:14px}.track{grid-template-columns:72px minmax(0,1fr) auto;gap:6px 12px;padding:14px 0}.track strong{font-size:17px}.track small,.track button,.track .listen{font-size:13px}.track time{font-size:12px}.track .listen{grid-column:2}.track time{grid-column:2}.track button{font-size:12px}.track button{grid-column:3;grid-row:1/3}.tabs button{padding:10px;font-size:13px}.library h2{font-size:25px}.track img{grid-row:1/3}.tail{font-size:15px}}
+/* 곡마다 정한 바탕색과 글자색이 페이지 전체를 칠한다. 색은 아래 themes에서 고친다. */
+:root{--field:#efc862;--ink:#2a1a04;--soft:color-mix(in srgb,var(--ink) 78%,var(--field));--line:color-mix(in srgb,var(--ink) 20%,transparent);--pad:clamp(20px,3.6vw,56px)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--field);transition:background-color .6s cubic-bezier(.2,.7,.2,1);scroll-padding-top:20px}
+body{color:var(--ink);font-family:"Wanted Sans Variable","Wanted Sans",system-ui,sans-serif;font-size:16px;line-height:1.6;letter-spacing:-.01em;word-break:keep-all;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom,0)}
+a{color:inherit}button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:4px}
+[hidden]{display:none!important}
 
-.album{margin-bottom:28px}
-.album p{max-width:55%;margin-bottom:22px}
-.moods{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px}
-.moods button{background:#0c1c37;border:1px solid #819ac3;border-radius:5px;color:#e4edff;font-size:14px;padding:10px 16px}
-.moods button[aria-pressed=true]{background:#d8e9ff;color:#102449;border-color:#d8e9ff}
-.album .next{font-size:14px}
-.album .eyeline{color:#c6dcff}
-.library{margin-top:44px}
-.track{grid-template-columns:136px minmax(0,1fr) auto auto;gap:20px;padding:23px 0}
-.track .info{min-width:0}
-.track .info p{font-size:15px;color:#435879;line-height:1.65;margin:7px 0 0}
-.track details{margin-top:10px}
-.track summary{color:#235096;cursor:pointer;font-size:14px;font-weight:600;width:fit-content;padding:5px 0}
-.track summary:focus-visible{outline:3px solid #618ef9}
-.track .info details p{background:#eaf0fb;border-left:3px solid #6087bc;padding:14px 16px;max-width:38em;color:#223c62}
-.track .actions{display:flex;flex-direction:column;align-items:center}
-.track .listen{padding:10px 0}
-.track .actions button{padding:8px}
-.track time{font-variant-numeric:tabular-nums}
-.track:target{outline:4px solid #e6effe}
-.credits{font-size:15px;line-height:1.7;color:#435879;margin:0 0 32px}
-.credits a{color:#214e90;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:850px){
-.track{grid-template-columns:90px minmax(0,1fr);gap:8px 14px;align-items:start}
-.track .info{grid-column:2;grid-row:1/3}
-.track time{grid-row:2;grid-column:1;text-align:center;font-size:12px}
-.track img{grid-row:1;grid-column:1}
-.track .actions{grid-column:2;flex-direction:row;gap:16px;flex-wrap:wrap}
-.track .info p{font-size:14px}
-.album .next{display:block;width:fit-content;margin:16px 0 0}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:22px var(--pad)}
+.mark{display:flex;align-items:center;gap:10px;font:500 17px/1 Unbounded,sans-serif;text-decoration:none}
+.mark img{width:28px;height:28px;border-radius:7px}
+.bar nav{display:flex;gap:clamp(16px,2.2vw,30px)}
+.bar nav a{font-size:15px;padding:10px 0;text-decoration:none;color:var(--soft)}
+.bar nav a:hover,.bar nav [aria-current]{color:var(--ink)}.bar nav [aria-current]{font-weight:700}
+
+main{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);column-gap:clamp(32px,5vw,84px);padding:6px var(--pad) 0;align-items:start}
+.stage{position:sticky;top:20px;padding-bottom:32px}
+.screen{position:relative;aspect-ratio:16/9;max-height:62vh;border-radius:6px}
+.screen button{display:block;height:100%;border-radius:6px;overflow:hidden}
+.screen img{display:block;height:100%;width:auto;max-width:100%;object-fit:cover;border-radius:6px}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:6px;background:#000}
+.stage h1{font-size:clamp(38px,5.3vw,84px);font-weight:800;line-height:1.1;letter-spacing:-.05em;margin:clamp(20px,2.4vw,34px) 0 0 -.04em;text-wrap:balance}
+.line{font-size:clamp(17px,1.35vw,20px);line-height:1.6;margin-top:12px;max-width:34em}
+.story{color:var(--soft);margin-top:10px;max-width:40em}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-top:22px}
+.play{display:inline-flex;align-items:center;gap:11px;height:52px;padding:0 26px 0 22px;border-radius:26px;background:var(--ink);color:var(--field);font-weight:700;font-size:17px;transition:background-color .6s,color .6s,transform .12s}
+.play:active{transform:scale(.97)}.play svg{width:16px;height:16px;fill:currentColor}
+.acts .quiet{font-size:15px;font-weight:600;padding:12px 0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--line)}
+.quiet:hover{text-decoration-color:currentColor}
+
+.topics{display:flex;flex-wrap:wrap;gap:0 20px;margin-bottom:10px}
+.topics button{font-size:15px;color:var(--soft);padding:10px 0;white-space:nowrap}
+.topics button:hover{color:var(--ink)}
+.topics [aria-pressed=true]{color:var(--ink);font-weight:700;box-shadow:inset 0 -2px var(--ink)}
+.topics span{font-variant-numeric:tabular-nums;font-weight:500;margin-left:4px}
+.songs{list-style:none;padding:0}
+.songs button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:16px;width:100%;text-align:left;padding:7px 0;border-top:1px solid var(--line)}
+.songs b{font-size:clamp(19px,1.6vw,23px);font-weight:500;line-height:1.35;letter-spacing:-.035em;transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.songs button:hover b{transform:translateX(8px)}
+.songs time,.songs em{font-style:normal;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+.songs [aria-current] b{font-weight:800}.songs [aria-current] em{color:var(--ink);font-weight:700}
+.fail{padding:16px 0}
+
+.about{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;margin:40px var(--pad) 0;padding:24px 0 40px;border-top:1px solid var(--line);font-size:15px}
+.about p{max-width:44em}.about a{font-weight:600;text-underline-offset:5px;text-decoration-thickness:1px}
+
+@media(max-width:860px){
+main{display:block;padding-top:0}
+.stage{position:static;display:contents}
+.screen{max-height:none;margin:0 calc(var(--pad)*-1);border-radius:0}
+.screen button,.screen img,.screen iframe{border-radius:0}
+.screen.square:not(.on) button{margin:0 auto}
+.on{position:sticky;top:0;z-index:2}
+.stage h1{font-size:clamp(36px,11vw,60px)}
+.acts{gap:6px 20px;margin-bottom:38px}
+.topics{gap:0 16px}.songs button{padding:11px 0}.songs b{font-size:20px}
+.songs button:hover b{transform:none}
+.about{margin-top:32px;flex-direction:column}
 }
-@media(max-width:600px){
-.album p{max-width:78%}.moods{gap:5px;margin:16px 0}.moods button{padding:9px 12px;font-size:13px}
-.vinyl{top:48%;right:-39%}.album h1{max-width:88%}
-.track{grid-template-columns:74px minmax(0,1fr);gap:6px 11px}
-.track .actions{gap:8px}.track .actions button{padding:10px 3px}
-.track .info details p{padding:10px}.library{margin-top:30px}
-}
-body .bar nav a{color:#4a5e7b}body .bar nav a[aria-current="page"]{color:#162c50;font-weight:700}
-@media(max-width:850px){.track{grid-template-rows:auto 1fr auto}.track .actions{grid-row:3}}
+@media(max-width:350px){.bar nav{gap:12px}.bar nav a{font-size:14px}.mark img{display:none}.topics{gap:0 13px}.topics button{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*,html{transition:none!important}}
 </style></head><body>
-
-<header class="wrap bar">
-  <a class="mark" href="/"><img src="/binv-profile.jpg" alt="" width="36" height="36">BINV</a>
-  <nav aria-label="사이트 메뉴">
-    <a href="/now">Now</a>
-    <a href="/ideas">Ideas</a>
-    <a href="/notes">Notes</a>
-  <a href="/music" aria-current="page">Music</a></nav>
+<header class="bar">
+  <a class="mark" href="/"><img src="/binv-profile.jpg" alt="" width="28" height="28">BINV</a>
+  <nav aria-label="사이트 메뉴"><a href="/now">Now</a><a href="/ideas">Ideas</a><a href="/notes">Notes</a><a href="/music" aria-current="page">Music</a></nav>
 </header>
-<main class="wrap" id="main">
-<section class="album" aria-label="추천 음악">
-<div class="vinyl" aria-hidden="true"></div>
-<div class="eyeline">BINV MUSIC &nbsp; / &nbsp; 오늘의 추천</div>
-<div class="moods" role="group" aria-label="추천곡 고르기"><button aria-pressed="true">기도</button><button aria-pressed="false">가족</button><button aria-pressed="false">일상</button></div>
-<h1 aria-live="polite">오늘도 주님의 사랑을</h1><p>아침에 기도할 때 듣는 음악</p>
-<a class="play" href="https://www.youtube.com/watch?v=f97QDjUDr5g" target="_blank" rel="noopener">▶　가사 영상 보기</a>
-<a class="next" href="#song-e7eJ7cTwT4s">다음 곡 · 들어주소서 ↓</a>
+<main id="main">
+<section class="stage" aria-label="고른 곡">
+  <div class="screen"><button type="button" aria-label="오늘도 주님의 사랑을 재생"><img src="/music-covers/f97QDjUDr5g.webp" alt="" width="1280" height="720"></button></div>
+  <h1>오늘도 주님의 사랑을</h1>
+  <p class="line">아침에 기도할 때 듣는 음악</p>
+  <p class="story" hidden></p>
+  <div class="acts">
+    <button type="button" class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.2v13.6L14.5 8z"/></svg><span>재생</span></button>
+    <button type="button" class="quiet copy">링크 복사</button>
+    <a class="quiet yt" href="https://www.youtube.com/watch?v=f97QDjUDr5g" target="_blank" rel="noopener">유튜브에서 열기</a>
+  </div>
 </section>
-<p class="credits">BIN이 가사를 쓰고 Suno로 만든 여러 버전 중 발매할 곡을 골랐습니다. <a href="/read/music-from-lyrics-to-release">제작 과정 읽기 ↗</a></p>
-<div class="library"><h2>발매한 음악 <small id="count" aria-live="polite"></small></h2>
-<div class="tabs" aria-label="음악 주제" role="group"><button aria-pressed="true">전체</button><button aria-pressed="false">기도와 묵상</button><button aria-pressed="false">가족의 순간</button><button aria-pressed="false">일상과 감정</button></div></div>
-<div id="tracks"><p>곡 목록을 불러오고 있습니다.</p></div>
-<div class="tail"><a href="#main">추천곡으로 돌아가기 ↑</a><a href="https://open.spotify.com/artist/55Vfg9FnR4EOth5ecFItkc" target="_blank" rel="noopener">Spotify에서 BINV 듣기 ↗</a></div>
+<section aria-label="발매한 음악">
+  <div class="topics" role="group" aria-label="음악 주제"></div>
+  <ol class="songs"></ol>
+</section>
 </main>
+<footer class="about">
+  <p>BIN이 가사를 쓰고, Suno로 만든 여러 버전 중 발매할 곡을 골랐습니다. <a href="/read/music-from-lyrics-to-release">제작 과정 읽기</a></p>
+  <a href="https://open.spotify.com/artist/55Vfg9FnR4EOth5ecFItkc" target="_blank" rel="noopener">Spotify에서 듣기</a>
+</footer>
+<div id="say" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
 <script>
 const notes={
  "xegZormTrEU": [
@@ -164,66 +169,97 @@ const notes={
   "아직 함께 걸어 보지 못한 길을 아빠가 먼저 상상했습니다. 그 길에 음악을 붙여 둘이 나란히 걷는 시간을 앞서 그려 봤습니다."
  ]
 };
-const list=document.getElementById('tracks'),buttons=[...document.querySelectorAll('.tabs button')];
-function filter(topic){
- let total=0;
- for(const row of list.children){row.hidden=topic!=='전체'&&row.dataset.topic!==topic;if(!row.hidden)total++}
- buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===topic)));
- document.getElementById('count').textContent=total+'곡';
-}
-function jump(){
- const row=document.getElementById(location.hash.slice(1));
- if(row?.classList.contains('track')){if(row.hidden)filter('전체');row.scrollIntoView({block:'center'})}
-}
-function render(data){
- const picks=[
- ['f97QDjUDr5g','e7eJ7cTwT4s','아침에 기도할 때 듣는 음악'],
- ['XoWSPx92wG0','APj9rFiSQ6E','아빠가 미리 그려 본 첫 산책'],
- ['9Ft00ibiKeA','q_v5v-W3QYk','하루 끝에 건네는 건배 한마디']
- ];
- const moods=[...document.querySelectorAll('.moods button')];
- const hero=document.querySelector('.album');
- moods.forEach((btn,i)=>btn.onclick=()=>{
-  const [id,nextId,line]=picks[i];
-  const song=data.music.find(s=>s.videoId===id),next=data.music.find(s=>s.videoId===nextId);
-  if(!song||!next)return;
-  moods.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
-  hero.querySelector('h1').textContent=song.title;
-  hero.querySelector('p').textContent=line;
-  const play=hero.querySelector('.play'),link=hero.querySelector('.next');
-  play.href='https://www.youtube.com/watch?v='+id;
-  play.textContent=song.kind==='audio'?'▶　음원 듣기':'▶　가사 영상 보기';
-  link.onclick=()=>{if(location.hash===link.hash)jump()};
-  link.href='#song-'+nextId;link.textContent='다음 곡 · '+next.title+' ↓';
-  hero.style.background=['','linear-gradient(120deg,#3c1932,#854561)','linear-gradient(120deg,#142333,#24605d)'][i];
- });
- list.replaceChildren();
- for(const song of data.music.slice().sort((a,b)=>(b.released||'').localeCompare(a.released||''))){
-  const row=document.createElement('div');row.className='track';row.id='song-'+song.videoId;row.dataset.topic=song.collection;
-  row.innerHTML='<img alt="" width="320" height="180" loading="lazy"><div class="info"><a><strong></strong></a><small></small></div><time></time><div class="actions"><a class="listen"></a><button>링크 복사</button></div>';
-  const img=row.querySelector('img');img.onerror=()=>{img.onerror=null;img.src='/binv-header.jpg'};
-  img.src=song.thumbnail||'https://i.ytimg.com/vi/'+song.videoId+'/mqdefault.jpg';
-  row.querySelector('strong').textContent=song.title;
-  row.querySelector('small').textContent=song.collection||'BINV MUSIC';
-  row.querySelector('time').textContent=(song.released||'').replaceAll('-','.');
-  row.querySelector('.listen').textContent=(song.kind==='audio'?'음원 듣기':'가사 영상 보기')+' ↗';
-  for(const a of row.querySelectorAll('a')){a.href='https://www.youtube.com/watch?v='+song.videoId;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',song.title+' · '+row.querySelector('.listen').textContent)}
-  const copy=row.querySelector('button');copy.setAttribute('aria-label',song.title+' 링크 복사');
-  copy.onclick=async()=>{const url='https://binv.ai/music#'+row.id;try{await navigator.clipboard.writeText(url);copy.textContent='복사 완료';setTimeout(()=>copy.textContent='링크 복사',1700)}catch{window.prompt('곡 주소를 복사하세요',url)}};
-  const [cue,story]=notes[song.videoId]||[];
-  const info=row.querySelector('.info');
-  if(cue){const p=document.createElement('p');p.textContent=cue;info.append(p)}
-  if(story){
-   const d=document.createElement('details');
-   d.innerHTML='<summary>제작 이야기</summary><p></p>';
-   d.querySelector('p').textContent=story;
-   d.querySelector('summary').setAttribute('aria-label',song.title+' 제작 이야기');
-   info.append(d);
-  }
-  list.append(row)
+// 표지에서 고른 [바탕색, 글자색]. 새 곡은 표지를 /music-covers/<videoId>.webp로 넣고 여기에 한 줄 더한다.
+const themes={
+ xegZormTrEU:['#8fbbe3','#0c1f33'],'2b_e_Eg4esU':['#1b2a4d','#f6e4b8'],yRGt11etyy4:['#f29133','#2b1000'],
+ APj9rFiSQ6E:['#eaa994','#3a120c'],e7eJ7cTwT4s:['#4a2f10','#fbe0a8'],sIZYNPg20N0:['#3b2f66','#f9d9c6'],
+ qT5PqWNbr6I:['#9a1a16','#ffece4'],f97QDjUDr5g:['#efc862','#2a1a04'],'q_v5v-W3QYk':['#b7c4d0','#14202b'],
+ '9Ft00ibiKeA':['#fbbe1f','#1b1a2e'],bDQVV9A2w7c:['#93aede','#111d3d'],'Tb6-KUfGMIc':['#1d4a42','#e3f2d6'],
+ HhTYJCVh8Kk:['#cfb6ea','#2a1740'],hCW0EPcG6mI:['#d5d8dc','#16191d'],XoWSPx92wG0:['#a9cf74','#16300e']
+};
+const topics=[['전체'],['기도와 묵상','f97QDjUDr5g'],['가족의 순간','XoWSPx92wG0'],['일상과 감정','9Ft00ibiKeA']];
+const lines={f97QDjUDr5g:'아침에 기도할 때 듣는 음악',XoWSPx92wG0:'아빠가 미리 그려 본 첫 산책','9Ft00ibiKeA':'하루 끝에 건네는 건배 한마디'};
+const $=s=>document.querySelector(s),root=document.documentElement;
+const screen_=$('.screen'),cover=$('.screen button'),art=$('.screen img'),play=$('.play'),list=$('.songs'),YT='https://www.youtube-nocookie.com';
+const icons={play:'M3 1.2v13.6L14.5 8z',pause:'M3 1.5h3.6v13H3zM9.4 1.5H13v13H9.4z'};
+let songs=[],now=null,topic='전체',frame=null,playing=false;
+
+const shown=()=>songs.filter(s=>topic==='전체'||s.collection===topic);
+function state(on){
+ playing=on;
+ play.querySelector('path').setAttribute('d',on?icons.pause:icons.play);
+ play.querySelector('span').textContent=on?'일시정지':'재생';
+ for(const b of list.querySelectorAll('button')){
+  const mine=b.dataset.id===now.videoId;
+  mine?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current');
+  b.querySelector('time').hidden=mine&&on;b.querySelector('em').hidden=!(mine&&on);
  }
- buttons.forEach(b=>b.onclick=()=>{if(location.hash)history.replaceState(null,'',location.pathname);filter(b.textContent)});
- filter('전체');window.addEventListener('hashchange',jump);jump();
 }
-fetch('/binv-data.json').then(r=>r.json()).then(render).catch(()=>list.textContent='목록을 불러오지 못했습니다. 새로고침하거나 아래 Spotify 링크를 이용해 주세요.');
+function close(){frame?.remove();frame=null;screen_.classList.remove('on');cover.hidden=false}
+function send(func){frame?.contentWindow.postMessage(JSON.stringify({event:'command',func,args:[]}),YT)}
+function select(song,{start=false,link=true}={}){
+ now=song;close();
+ const id=song.videoId,[bg,ink]=themes[id]||['#d5d8dc','#16191d'],[cue,story]=notes[id]||[];
+ root.style.setProperty('--field',bg);root.style.setProperty('--ink',ink);$('meta[name=theme-color]').content=bg;
+ screen_.classList.toggle('square',song.kind==='audio');
+ art.onerror=()=>{art.onerror=null;art.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'};
+ art.width=song.kind==='audio'?720:1280;art.src='/music-covers/'+id+'.webp';
+ cover.setAttribute('aria-label',song.title+' 재생');
+ $('h1').textContent=song.title;
+ $('.line').textContent=lines[id]||cue||'';
+ $('.story').textContent=story||'';$('.story').hidden=!story;
+ $('.yt').href='https://www.youtube.com/watch?v='+id;
+ $('.copy').textContent='링크 복사';
+ if(link)history.replaceState(null,'','#song-'+id);
+ start?begin():state(false);
+}
+function begin(){
+ frame=document.createElement('iframe');
+ frame.title=now.title+' 재생 화면';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
+ frame.referrerPolicy='strict-origin-when-cross-origin';
+ frame.src=YT+'/embed/'+now.videoId+'?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);
+ const f=frame;f.onload=()=>f.contentWindow?.postMessage(JSON.stringify({event:'listening',id:1}),YT);
+ cover.hidden=true;screen_.classList.add('on');screen_.append(frame);state(true);
+}
+function toggle(){if(!now)return;if(!frame)return begin();send(playing?'pauseVideo':'playVideo');state(!playing)}
+addEventListener('message',e=>{
+ if(!frame||e.origin!==YT||e.source!==frame.contentWindow)return;
+ let s;try{s=JSON.parse(e.data).info?.playerState}catch{return}
+ if(s===1&&!playing)state(true);else if(s===2&&playing)state(false);
+ else if(s===0){ // 끝나면 지금 보이는 목록의 다음 곡으로
+  const q=shown(),next=q[q.findIndex(x=>x.videoId===now.videoId)+1];
+  if(next){select(next,{start:true});$('#say').textContent=next.title+' 재생 중'}else{close();state(false)}
+ }
+});
+function draw(){
+ for(const b of $('.topics').children)b.setAttribute('aria-pressed',String(b.dataset.t===topic));
+ list.replaceChildren(...shown().map(s=>{
+  const li=document.createElement('li');
+  li.innerHTML='<button type="button"><b></b><time></time><em hidden>재생 중</em></button>';
+  const b=li.firstChild;b.dataset.id=s.videoId;
+  b.querySelector('b').textContent=s.title;
+  const t=b.querySelector('time');t.dateTime=s.released||'';t.textContent=(s.released||'').replaceAll('-','.');
+  b.onclick=()=>now.videoId===s.videoId?toggle():select(s,{start:true});
+  return li;
+ }));
+ state(playing);
+}
+function fromLink(){const s=songs.find(s=>'#song-'+s.videoId===location.hash);if(s&&s!==now){topic='전체';select(s,{link:false});draw()}return !!s}
+play.onclick=cover.onclick=toggle;
+$('.copy').onclick=async e=>{
+ const url='https://binv.ai/music#song-'+now.videoId,b=e.currentTarget;
+ try{await navigator.clipboard.writeText(url);b.textContent='복사했습니다';$('#say').textContent='링크를 복사했습니다';setTimeout(()=>b.textContent='링크 복사',1700)}catch{prompt('곡 주소를 복사하세요',url)}
+};
+fetch('/binv-data.json').then(r=>r.json()).then(d=>{
+ songs=d.music.slice().sort((a,b)=>(b.released||'').localeCompare(a.released||''));
+ $('.topics').replaceChildren(...topics.map(([t,pick])=>{
+  const b=document.createElement('button');b.type='button';b.dataset.t=t;b.innerHTML='<i style="font-style:normal"></i><span></span>';
+  b.firstChild.textContent=t;b.lastChild.textContent=t==='전체'?songs.length:songs.filter(s=>s.collection===t).length;
+  b.onclick=()=>{topic=t;const s=songs.find(s=>s.videoId===pick);if(s&&!playing&&now.collection!==t)select(s);draw()};
+  return b;
+ }));
+ now=songs.find(s=>s.videoId==='f97QDjUDr5g')||songs[0];
+ if(!fromLink())select(now,{link:false});
+ draw();addEventListener('hashchange',fromLink);
+}).catch(()=>{const p=document.createElement('li');p.className='fail';p.textContent='목록을 불러오지 못했습니다. 새로고침하거나 아래 Spotify에서 들어 주세요.';list.replaceChildren(p)});
 </script></body></html>
