@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AI와 함께 쓰는 작업실 · Claude Code와 Codex 활용 기록 — BINV</title>
-<meta name="description" content="AI도 읽을 수 있는 작업실을 만들고, 깨질 때마다 고친 기록. 지도 한 장과 자료를 두는 세 곳, 다음에도 쓸 판단.">
+<meta name="description" content="BIN의 AI 협업과 편집 사례 세 가지. 규칙 대조 요청문, PC 간 작업 인계 메모, 영상 첫 장면 검토표를 복사해 써 보세요.">
 <meta property="og:title" content="AI와 함께 쓰는 작업실 · Claude Code와 Codex 활용 기록 — BINV">
-<meta property="og:description" content="AI도 읽을 수 있는 작업실을 만들고, 깨질 때마다 고친 기록.">
+<meta property="og:description" content="BIN의 AI 협업과 편집 사례 세 가지. 규칙 대조 요청문, PC 간 작업 인계 메모, 영상 첫 장면 검토표를 복사해 써 보세요.">
 <meta property="og:url" content="https://binv.ai/workbench">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="BINV">
@@ -83,6 +83,28 @@
     .plan-rooms li::before { height: 24px; top: -25px; left: 32px; }
     .wb-story blockquote { font-size: 1.25rem; }
   }
+
+.lab{color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.lab summary{cursor:pointer;display:flex;align-items:center;gap:20px;padding:23px 0;border-top:1px solid #bbc6ce;list-style:none;font-size:clamp(1.1rem,2vw,1.45rem);font-weight:600;letter-spacing:-.03em}
+.lab summary::-webkit-details-marker{display:none}
+.lab summary:after{content:'+';margin-left:auto;color:#345b9d;font:26px/1 system-ui}
+.lab details[open] summary:after{content:'−'}
+.lab summary span,.lab b{color:#345b9d;font-size:.88rem;font-weight:600;letter-spacing:0}
+.lab summary span{min-width:128px}
+.lab details:first-of-type summary{border-top:2px solid #345b9d}
+.lab article{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:5px 0 38px;line-height:1.8}
+.lab article p{margin:0 0 16px;color:#414e59}
+.lab aside{color:#1f252d;background:#e9eff6;padding:24px;align-self:start;border-radius:5px}
+.lab pre{white-space:pre-wrap;font:inherit;margin:12px 0 20px;user-select:all}
+.lab button{cursor:pointer;background:#284e88;color:white;border:0;border-radius:4px;padding:10px 16px;font:inherit;font-size:.92rem}
+.lab a{color:#284e88;text-decoration:underline;text-underline-offset:5px}
+.lab h2{margin-bottom:24px}
+.lab article p{color:var(--muted)}
+.lab summary span,.lab summary:after,.lab div b,.lab a{color:#91baff}
+.lab summary,.lab details:first-of-type summary{border-color:#425671}
+.lab :focus-visible{outline-color:#91baff}
+.lab :focus-visible{outline:3px solid #3466ac;outline-offset:4px}
+@media(max-width:760px){.lab article{grid-template-columns:1fr;gap:20px}.lab summary{display:grid;grid-template-columns:1fr auto;gap:6px}.lab summary span{grid-column:1/-1}.lab aside{padding:18px}}
 </style>
 </head>
 <body>
@@ -99,10 +121,59 @@
 <main>
   <header class="wrap wb-head">
     <h1>AI와 함께 쓰는 작업실</h1>
-    <p class="wb-what">BIN이 AI와 일하는 방식을 정리한 한 장.</p>
-    <p>새 대화를 열 때마다 처음 10분은 설명이었다.<br>그래서 AI도 읽을 수 있는 작업실을 만들었다.<br>쓰다가 깨지면 고친다.</p>
+    <p class="wb-what">작업 규칙을 고치고, 다른 PC에서 이어 쓰고, 영상의 첫 장면을 다시 고른 기록.</p>
+    <p>필요한 사례를 펼쳐 양식을 복사해 보세요.</p>
   </header>
 
+  <section class="wrap wb-section lab" aria-labelledby="examples"><h2 id="examples">내 작업에 써보기</h2>
+<details open><summary><span>01　AI 협업</span>AI가 예전 규칙을 따를 때</summary>
+<article><div><p>음악 작업을 시작했는데 AI는 음악 이야기를 꺼내지 않았다. 예전 문서에 음악을 다루지 않는다는 문장이 남아 있었다.</p><p>서로 어긋난 문장을 찾아 오래된 지침을 걷어냈다. 바뀐 결정에는 날짜를 붙이고, 새 대화에서 먼저 읽을 문서를 한 곳으로 정했다.</p><b>직접 확인하기</b><p>새 대화에서 같은 일을 맡겨 본다. 예전 규칙이 다시 나오면 먼저 읽은 문서와 인용한 출처를 확인한다.</p>
+<a href="/read/one-map-for-ai-helpers">AI 도우미에게 지도 한 장을 건넸다 ↗</a></div>
+<aside><b>규칙 대조 요청문</b><pre>다음 두 문서에서 같은 일에 다른 지시를 내리는 부분을 찾아줘.
+문서 A [내용과 날짜]
+문서 B [내용과 날짜]
+최종 결정 [직접 승인한 내용과 근거]
+충돌한 문장과 수정안을 짝지어 보여줘. 근거가 모자라면 질문으로 남기고 원문은 고치지 마.</pre><button type="button" hidden aria-live="polite">규칙 대조 요청문 복사</button></aside></article></details>
+<details><summary><span>02　작업 환경</span>다른 PC에서 어제 하던 일을 열 때</summary>
+<article><div><p>PC 세 대를 오가다 보니 어제 고친 작업 규칙이 오늘 쓰는 컴퓨터에도 있는지 매번 확인해야 했다.</p><p>수정 이력이 필요한 원고는 기록장에, 휴대폰에서도 볼 완성본은 공유 창고에 뒀다. 편집 중인 큰 파일은 작업하는 PC에 남겼다.</p><b>직접 확인하기</b><p>다른 PC에서 원고의 마지막 수정 문장을 찾아본다. 다르면 두 사본을 보존하고 변경 내용을 비교한 뒤 이어 간다.</p>
+<a href="/read/one-workbench-on-three-pcs">PC 세 대에서 같은 작업실을 쓰기까지 ↗</a></div>
+<aside><b>작업 인계 메모</b><pre>마지막으로 확인한 시각 [ ]
+최신 원고와 버전 [ ]
+완성본을 열 수 있는 위치 [ ]
+이 PC에만 있는 편집 파일 [ ]
+다음 PC에서 첫 번째로 할 일 [ ]</pre><button type="button" hidden aria-live="polite">작업 인계 메모 복사</button></aside></article></details>
+<details><summary><span>03　영상 편집</span>첫 3초에 무엇을 보여줄까</summary>
+<article><div><p>52.8초짜리 쇼핑 영상을 처음 보는 사람처럼 다시 봤다. 초반에 무엇을 추천할지 알기 어려웠고, 첫 상품도 눈에 띄지 않았다.</p><p>소개할 개수를 먼저 알리고 상품 순서를 바꿨다. 화면에 남은 수하물 태그 바코드를 가리고 영상을 30초대로 줄였다.</p><b>직접 확인하기</b><p>소리를 끄고 첫 장면을 본 뒤 영상의 내용을 한 문장으로 적는다. 실제 내용과 다르면 첫 컷이나 자막부터 바꿔 본다.</p>
+<a href="/read/four-reels-in-one-night">하룻밤에 릴스 네 편을 만든 과정 ↗</a></div>
+<aside><b>첫 장면 검토표</b><pre>첫 3초만 보고 예상한 내용 [ ]
+실제로 영상에서 보여 주는 것 [ ]
+맨 앞으로 옮겨 볼 장면과 이유 [ ]
+가려야 할 글자·얼굴·바코드 [ ]
+덜어낼 수 있는 컷 [ ]</pre><button type="button" hidden aria-live="polite">첫 장면 검토표 복사</button></aside></article></details>
+</section>
+<script>
+document.querySelectorAll('.lab button').forEach(btn=>{
+  btn.hidden=false;
+  const label=btn.textContent;
+  let timer;
+  btn.onclick=async()=>{
+    const sample=btn.previousElementSibling;
+    try{
+      await navigator.clipboard.writeText(sample.textContent);
+      btn.textContent='복사했어요';
+    }catch{
+      const range=document.createRange();
+      range.selectNodeContents(sample);
+      const sel=window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      btn.textContent='선택한 글을 직접 복사해 주세요';
+    }
+    clearTimeout(timer);
+    timer=setTimeout(()=>btn.textContent=label,3500);
+  };
+});
+</script>
   <section class="wrap wb-section" aria-labelledby="plan-title">
     <h2 id="plan-title">지도 한 장, 자료를 두는 세 곳</h2>
     <div class="plan">
@@ -148,7 +219,7 @@
       <li><a href="/read/one-map-for-ai-helpers"><time datetime="2026-12-05">2026-12-05</time>AI 도우미에게 지도 한 장을 건넸다</a></li>
       <li><a href="/read/one-workbench-on-three-pcs"><time datetime="2026-12-03">2026-12-03</time>PC 세 대에서 같은 작업실을 쓰기까지</a></li>
     </ul>
-    <p class="checked">확인한 날짜 <time datetime="2026-12-23">2026-12-23</time></p>
+    <p class="checked">확인한 날짜 <time datetime="2026-12-30">2026-12-30</time></p>
   </section>
 </main>
 
