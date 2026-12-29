@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인 포트폴리오에 Now·Ideas·Notes를 만든 이유 — BINV</title>
+<meta property="og:image" content="https://binv.ai/binv-header.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070A12">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/site.css">
+<style>
+  /* List */
+  .list { list-style: none; border-top: 1px solid var(--line); }
+  .list li { border-bottom: 1px solid var(--line); }
+  .list a { display: grid; grid-template-columns: 8rem 1fr; gap: 0.5rem 2rem; padding-block: 1.5rem; text-decoration: none; }
+  .list .meta { color: var(--muted); font-size: 0.875rem; padding-top: 0.3rem; }
+  .list .meta b { display: block; font-family: var(--display); font-weight: 500; color: var(--blue-soft); font-size: 0.8125rem; }
+  .list h2 { font-size: clamp(1.25rem, 2.4vw, 1.5rem); font-weight: 600; line-height: 1.4; }
+  .list p { color: var(--muted); margin-top: 0.3rem; max-width: 40em; }
+  .list a:hover h2, .list a:focus-visible h2 { color: var(--blue-soft); }
+
+  /* Single note */
+  .note { max-width: 40rem; }
+  .note .meta { color: var(--muted); font-size: 0.9375rem; margin-bottom: 0.75rem; }
+  .note .meta b { font-family: var(--display); font-weight: 500; color: var(--blue-soft); margin-right: 0.75rem; }
+  .note h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; }
+  .note .horizon { height: 1px; margin: 1.75rem 0 2.5rem; background: linear-gradient(90deg, var(--blue) 0%, var(--blue-soft) 45%, transparent 100%); box-shadow: 0 0 14px 1px rgba(61, 123, 255, 0.5); }
+  .body { font-size: 1.125rem; line-height: 1.85; }
+  .body > * + * { margin-top: 1.25rem; }
+  .body h2 { font-size: 1.375rem; font-weight: 700; line-height: 1.4; margin-top: 3rem; }
+  .body h3 { font-size: 1.125rem; font-weight: 700; margin-top: 2rem; }
+  .body strong { color: var(--ink); font-weight: 700; }
+  .body a { color: var(--blue-soft); }
+  .body ul, .body ol { padding-left: 1.4rem; }
+  .body li + li { margin-top: 0.4rem; }
+  .body blockquote { border-left: 2px solid var(--blue); padding: 0.25rem 0 0.25rem 1.25rem; font-family: var(--display); font-weight: 300; font-size: 1.25rem; line-height: 1.5; }
+  .body code { font-size: 0.95em; background: rgba(233, 237, 245, 0.08); padding: 0.1em 0.4em; border-radius: 4px; }
+  .body img { max-width: 100%; border-radius: 8px; }
+  .body hr { border: 0; border-top: 1px solid var(--line); }
+  .back { display: inline-block; margin-top: 4rem; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .back:hover, .back:focus-visible { color: var(--ink); border-color: var(--blue); }
+
+
+  @media (max-width: 640px) {
+    .list a { grid-template-columns: 1fr; gap: 0.25rem; }
+    .list .meta b { display: inline; margin-right: 0.75rem; }
+  }
+</style>
+<link rel="stylesheet" href="/redesign.css">
+<link rel="stylesheet" href="/linear.css">
+
+<meta name="description" content="BINV 첫 홈페이지에 진행 중인 일과 아이디어, 제작 기록을 나눠 담은 과정. 작업의 어느 단계를 보여 줄지 정한 기준을 소개한다.">
+<meta property="og:title" content="개인 포트폴리오에 Now·Ideas·Notes를 만든 이유 — BINV">
+<meta property="og:description" content="BINV 첫 홈페이지에 진행 중인 일과 아이디어, 제작 기록을 나눠 담은 과정. 작업의 어느 단계를 보여 줄지 정한 기준을 소개한다.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://binv.ai/read/building-binv-around-the-present">
+<link rel="canonical" href="https://binv.ai/read/building-binv-around-the-present">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "홈페이지에 경력 대신 현재를 담았다", "description": "BINV 첫 홈페이지에 진행 중인 일과 아이디어, 제작 기록을 나눠 담은 과정. 작업의 어느 단계를 보여 줄지 정한 기준을 소개한다.", "datePublished": "2026-10-07", "inLanguage": "ko", "author": {"@type": "Person", "name": "BIN", "url": "https://binv.ai/"}, "mainEntityOfPage": "https://binv.ai/read/building-binv-around-the-present", "image": "https://binv.ai/binv-header.jpg"}</script>
+<style>
+.note .body,.note h1,.continue{overflow-wrap:anywhere;word-break:keep-all}
+.continue{margin:3rem 0 0;border-top:2px solid #345b9d;padding-top:1.4rem}
+.continue h2{font-size:1rem;margin:0 0 .7rem;color:#345b9d}
+.continue a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;text-decoration:none;border-bottom:1px solid #dce2e9;font-size:1.075rem;line-height:1.55}
+.continue a:hover,.continue a:focus-visible{text-decoration:underline;color:#345b9d}
+.continue span{color:#345b9d}
+</style></head>
+<body>
+
+<header class="wrap bar">
+  <a class="mark" href="/"><img src="/binv-profile.jpg" alt="" width="36" height="36">BINV</a>
+  <nav aria-label="사이트 메뉴">
+    <a href="/now">Now</a>
+    <a href="/ideas">Ideas</a>
+    <a href="/notes" aria-current="page">Notes</a>
+  <a href="/music">Music</a></nav>
+</header>
+
+<main class="wrap" id="main">
+<article class="note" style="padding-top:clamp(3rem,8vw,5rem)">
+<p class="meta"><b>BUILD</b> <time datetime="2026-10-07">2026-10-07</time></p>
+<h1>홈페이지에 경력 대신 현재를 담았다</h1><div class="horizon" aria-hidden="true"></div>
+<div class="body"><p>완성된 결과뿐 아니라 지금 무엇을 생각하고 만드는지 보여주기 위해, BINV 첫 홈페이지를 Now·Idea Bank·Notes로 구성했다.</p>
+<p>개인 홈페이지를 만들 때 가장 먼저 떠오르는 것은 자기소개다. 어떤 일을 했고, 무엇을 잘하고, 어떤 결과를 냈는지 정리하는 방식이다.</p>
+<p>BINV를 만들며 먼저 답하고 싶었던 질문은 조금 달랐다.</p>
+<p>“이 공간을 본 사람이 내가 요즘 무엇을 만들고 싶어 하는지 알 수 있을까?”</p>
+<p>그래서 홈페이지의 중심에 현재를 놓았다.</p>
+<h2>지금 시간을 쓰는 일</h2>
+<p>Now에는 지금 만들고 있는 것, 배우고 있는 것, 고민하고 있는 것을 담았다. BINV를 구축하는 일, 사이트를 운영하는 방법을 배우는 일, 생각을 기록으로 옮기는 일이 여기에 해당한다.</p>
+<p>현재에 관한 설명은 시간이 지나면 달라진다. 그때 내용을 고칠 수 있다는 점도 이 페이지의 역할이다. 소개 문장을 한 번 완성하는 것보다, 실제로 관심과 시간을 쓰는 일이 보이도록 유지하고 싶다.</p>
+<h2>생각과 실행 사이의 거리</h2>
+<p>Idea Bank에는 Seed → Growing → Building → Built라는 상태를 두었다.</p>
+<p>해보고 싶은 생각과 실제로 시작한 일을 구분하고, 결과가 나온 것은 따로 남기기 위해서다. 아이디어를 많이 적어두었다는 사실만으로 무언가를 만들었다고 말할 수는 없다.</p>
+<p>이 목록에서는 아이디어의 크기보다 현재 위치가 드러나기를 바란다. 모든 생각을 완성하겠다는 약속도 아니다. 지금 필요한지 다시 살펴보고, 당장 시작하지 않을 생각은 남겨둘 수 있다.</p>
+<h2>결과 옆에 남길 판단</h2>
+<p>Notes에는 작업 중의 질문과 선택을 기록하려고 한다.</p>
+<p>무엇을 만들었는지와 함께, 왜 시작했는지, 어디에서 막혔는지, 어떤 기준으로 결정했는지를 남기는 공간이다. 도구를 사용했다면 그 이름보다 어느 부분에 왜 사용했는지가 기록의 중심이 된다.</p>
+<p>이번 홈페이지에서는 완성된 성과를 채우기 전에, 현재의 관심과 아이디어의 상태를 볼 수 있는 구조부터 만들었다. 앞으로는 실제로 만든 것과 그 과정에서 배운 것을 이 구조에 쌓아가려 한다.</p>
+<h2>다음은 구조보다 기록</h2>
+<p>첫 버전의 틀은 마련됐다. 이제 확인할 것은 이 공간에 기록이 쌓이는가다.</p>
+<p>다음 점검에서는 실제로 시작한 일이 있는지, 결과가 나온 것이 있는지, 그 과정에서 남길 판단이 있는지 살펴보려 한다. 새로운 페이지는 지금의 공간으로 담기 어려운 내용이 생겼을 때 추가하면 된다.</p>
+<p>BINV를 보고 “요즘 이런 것을 만들고 싶어 하고, 이런 방향으로 가고 있구나”를 알 수 있다면, 이 홈페이지는 제 역할을 하고 있는 셈이다.</p>
+<p>Build Ideas. Nurture Vision.</p></div>
+<nav class="continue" aria-label="이어서 보기"><h2>이어서 보기</h2><a href="/read/b1-naming">BINV라는 이름을 짓기까지<span aria-hidden="true">→</span></a><a href="/read/one-workbench-on-three-pcs">PC 세 대에서 같은 작업실을 쓰기까지<span aria-hidden="true">→</span></a><a href="/ideas">아이디어가 자라는 과정 보기<span aria-hidden="true">→</span></a></nav>
+<a class="back" href="/notes">모든 기록 보기</a></article></main>
+<footer>
+  <div class="wrap">
+    <span>BINV — Build Ideas. Nurture Vision.</span>
+    <a href="mailto:hello@binv.ai">hello@binv.ai</a>
+  </div>
+</footer>
+</body></html>

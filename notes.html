@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Notes — BINV</title>
-<meta name="description" content="생각, 실험, 만드는 과정의 기록.">
-<meta property="og:title" content="Notes — BINV">
-<meta property="og:description" content="Build Ideas. Nurture Vision.">
+<title>AI 작업실·음악 발매·릴스 편집 기록 — BINV</title>
+<meta name="description" content="AI와 일하는 방법, 직접 쓴 가사의 발매 과정, 릴스 편집 실험을 BIN의 제작 기록으로 읽어보세요.">
+<meta property="og:title" content="AI 작업실·음악 발매·릴스 편집 기록 — BINV">
+<meta property="og:description" content="AI 작업실, 음악 발매, 영상 편집을 직접 해 본 기록.">
 <meta property="og:image" content="https://binv.ai/binv-header.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070A12">
@@ -57,6 +57,11 @@
 </style>
 <link rel="stylesheet" href="/redesign.css">
 <link rel="stylesheet" href="/linear.css">
+<script>
+const oldSlug=new URLSearchParams(location.search).get('n');
+if(oldSlug) document.documentElement.classList.add('legacy');
+</script>
+<style>.legacy #archive{display:none}.list{overflow-wrap:anywhere}</style>
 </head>
 <body>
 
@@ -70,93 +75,35 @@
 </header>
 
 <main class="wrap" id="main">
-  <p class="notice" id="notice" hidden>지금은 내용을 불러오지 못했어요. 잠시 후 새로고침해 주세요.</p>
+<div id="archive"><div class="head"><h1>Notes</h1><div class="horizon" aria-hidden="true"></div>
+<p>AI와 함께 일하고, 음악을 발매하고, 영상을 다시 편집하며 내린 판단을 기록합니다.</p></div>
+<ul class="list"><!-- notes:start -->
+<li><a href="/read/december-2026"><div class="meta"><b>NOTES</b>2026-12-30</div><div><h2>12월 회고 · 17초짜리 릴스를 다시 열어 본 이유</h2><p>17초 릴스의 반응을 비교할 때 놓친 조건과 제목이 바뀐 음원의 제작 기록을 다시 찾은 과정을 정리했다.</p></div></a></li>
+<li><a href="/read/after-posting-reedit"><div class="meta"><b>BUILD</b>2026-12-12</div><div><h2>올린 다음에 다시 만든 것들</h2><p>사진으로 만든 뷔페 후기를 17초 영상으로 다시 편집했다. 첫 장면과 정보량을 바꾸고 채널마다 공개 방식을 달리한 기록.</p></div></a></li>
+<li><a href="/read/one-map-for-ai-helpers"><div class="meta"><b>LAB</b>2026-12-05</div><div><h2>AI 도우미에게 지도 한 장을 건넸다</h2><p>새 대화마다 반복하던 설명을 줄이기 위해 서로 다른 AI 작업 지침을 대조하고, 날짜별 결정과 판단 기준을 정리했다.</p></div></a></li>
+<li><a href="/read/one-workbench-on-three-pcs"><div class="meta"><b>BUILD</b>2026-12-03</div><div><h2>PC 세 대에서 같은 작업실을 쓰기까지</h2><p>세 대의 PC에서 AI 작업을 이어가기 위해 GitHub와 Google Drive, 로컬 폴더에 각각 어떤 자료를 뒀는지 정리했다.</p></div></a></li>
+<li><a href="/read/four-reels-in-one-night"><div class="meta"><b>BUILD</b>2026-11-29</div><div><h2>뾰리 계정을 다시 움직이려고 릴스 네 편을 만들었다</h2><p>도쿄 여행 사진과 영상으로 릴스 네 편을 만들며 잘못된 구매처를 고치고 예약 메일 장면을 살린 이유를 기록했다.</p></div></a></li>
+<li><a href="/read/music-from-lyrics-to-release"><div class="meta"><b>BUILD</b>2026-10-20</div><div><h2>내가 쓴 가사에 재생 버튼이 생겼다</h2><p>일상에서 쓴 가사로 Suno에서 곡을 만들고 음원과 커버를 골라 DistroKid로 발매했다. 가사 영상과 공개 과정까지 담았다.</p></div></a></li>
+<li><a href="/read/building-binv-around-the-present"><div class="meta"><b>BUILD</b>2026-10-07</div><div><h2>홈페이지에 경력 대신 현재를 담았다</h2><p>BINV 첫 홈페이지에 진행 중인 일과 아이디어, 제작 기록을 나눠 담은 과정. 작업의 어느 단계를 보여 줄지 정한 기준을 소개한다.</p></div></a></li>
+<li><a href="/read/b1-naming"><div class="meta"><b>BUILD</b>2026-10-05</div><div><h2>BINV라는 이름을 짓기까지</h2><p>브랜드 이름 후보를 좁힐 때 어떤 조건을 세웠는지, BIN과 Vision에서 BINV라는 이름이 어떻게 나왔는지 돌아봤다.</p></div></a></li>
+<!-- notes:end --></ul></div>
+<p class="notice" id="missing" hidden>찾는 기록이 없어요. <a href="/notes">모든 기록 보기</a></p>
 </main>
-
 <footer>
   <div class="wrap">
     <span>BINV — Build Ideas. Nurture Vision.</span>
     <a href="mailto:hello@binv.ai">hello@binv.ai</a>
   </div>
 </footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
 <script>
-  const main = document.getElementById("main");
-  const slug = new URLSearchParams(location.search).get("n");
-
-  function el(tag, cls, text) {
-    const e = document.createElement(tag);
-    if (cls) e.className = cls;
-    if (text !== undefined) e.textContent = text;
-    return e;
-  }
-  function fail() { document.getElementById("notice").hidden = false; }
-
-  // 검색용 정보. 모든 글이 이 HTML 하나를 쓰므로 대표 주소는 <head>에 고정하지 않고 여기서 하나만 넣는다.
-  // 주소는 sitemap.xml과 똑같이 쓴다.
-  function headTag(tag, attrs) {
-    const e = document.createElement(tag);
-    Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
-    document.head.append(e);
-  }
-  function setCanonical(path) { headTag("link", { rel: "canonical", href: "https://binv.ai" + path }); }
-
-  function renderList(notes) {
-    setCanonical("/notes");
-    const head = el("div", "head");
-    head.append(el("h1", "", "Notes"));
-    const hz = el("div", "horizon"); hz.setAttribute("aria-hidden", "true"); head.append(hz);
-    head.append(el("p", "", "생각, 실험, 만드는 과정과 그 안에서 내린 판단을 기록합니다. 공개할 가치가 있는 기록이 이곳에 쌓입니다."));
-    main.prepend(head);
-
-    const ul = el("ul", "list");
-    notes.forEach(n => {
-      const li = el("li");
-      const a = el("a"); a.href = "/notes?n=" + encodeURIComponent(n.slug);
-      const meta = el("div", "meta");
-      meta.append(el("b", "", n.series || ""), document.createTextNode(n.date || ""));
-      const txt = el("div");
-      txt.append(el("h2", "", n.title || ""));
-      if (n.summary) txt.append(el("p", "", n.summary));
-      a.append(meta, txt); li.append(a); ul.append(li);
-    });
-    if (!notes.length) ul.append(el("li", "notice", "첫 기록을 준비하고 있어요."));
-    main.append(ul);
-  }
-
-  function renderNote(n, md) {
-    document.title = n.title + " — BINV";
-    setCanonical("/notes?n=" + encodeURIComponent(n.slug));
-    if (n.summary) document.querySelector('meta[name="description"]').content = n.summary;
-    const art = el("article", "note");
-    art.style.paddingTop = "clamp(3rem, 8vw, 5rem)";
-    const meta = el("p", "meta");
-    meta.append(el("b", "", n.series || ""), document.createTextNode(n.date || ""));
-    art.append(meta, el("h1", "", n.title));
-    const hz = el("div", "horizon"); hz.setAttribute("aria-hidden", "true"); art.append(hz);
-    const body = el("div", "body");
-    body.innerHTML = DOMPurify.sanitize(marked.parse(md));
-    art.append(body);
-    const back = el("a", "back", "모든 기록 보기"); back.href = "/notes";
-    art.append(back);
-    main.append(art);
-  }
-
-  fetch("/binv-data.json", { cache: "no-cache" })
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(data => {
-      const notes = (Array.isArray(data.notes) ? data.notes : [])
-        .slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-      if (!slug) return renderList(notes);
-      const n = notes.find(x => x.slug === slug);
-      if (!n) { headTag("meta", { name: "robots", content: "noindex" }); main.append(el("p", "notice", "찾는 기록이 없어요.")); return; }
-      return fetch("/posts/" + encodeURIComponent(n.slug) + ".md", { cache: "no-cache" })
-        .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
-        .then(md => renderNote(n, md));
-    })
-    .catch(fail);
-</script>
-</body>
-</html>
+if(oldSlug){
+ const link=[...document.querySelectorAll('.list a')].find(a=>a.pathname==='/read/'+oldSlug);
+ if(link)location.replace(link.pathname+location.hash);
+ else{
+  const meta=document.createElement('meta');meta.name='robots';meta.content='noindex';document.head.append(meta);
+  document.getElementById('missing').hidden=false;
+ }
+}else{
+ const canonical=document.createElement('link');canonical.rel='canonical';canonical.href='https://binv.ai/notes';document.head.append(canonical);
+}
+</script></body></html>

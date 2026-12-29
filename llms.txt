@@ -1,6 +1,6 @@
 # BINV
 
-> Build Ideas. Nurture Vision. — BINV는 BIN이 아이디어·업무·AI·음악을 실험하고, 생각 → 아이디어 → 실험 → 제작 → 결과의 과정을 기록하는 개인 공간입니다. 특정 회사나 직함이 아니라 생각과 작업 그 자체로 이야기합니다.
+> BINV는 BIN이 AI와 함께 일하고, 음악과 영상을 만들며 배운 점을 기록하는 작업실입니다.
 
 콘텐츠는 네 가지 시리즈로 나뉩니다: BUILD(만드는 과정), LAB(AI·도구 실험), NOTES(생각과 관점), WORK(일하는 방식).
 최신 상태(지금 하는 일, 기록 목록, 아이디어 단계)는 아래 JSON 파일에 항상 최신으로 정리되어 있습니다.
@@ -23,7 +23,6 @@
 
 - [YouTube](https://www.youtube.com/@binvco)
 - [Instagram](https://www.instagram.com/binv.ai)
-- [Threads](https://www.threads.com/@binv.ai)
 - [X](https://x.com/binvco)
 - [LinkedIn](https://www.linkedin.com/in/binv)
 

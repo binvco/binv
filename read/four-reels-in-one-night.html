@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>기존 사진과 영상으로 인스타 릴스 네 편 만들기 — BINV</title>
+<meta property="og:image" content="https://binv.ai/binv-header.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070A12">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/site.css">
+<style>
+  /* List */
+  .list { list-style: none; border-top: 1px solid var(--line); }
+  .list li { border-bottom: 1px solid var(--line); }
+  .list a { display: grid; grid-template-columns: 8rem 1fr; gap: 0.5rem 2rem; padding-block: 1.5rem; text-decoration: none; }
+  .list .meta { color: var(--muted); font-size: 0.875rem; padding-top: 0.3rem; }
+  .list .meta b { display: block; font-family: var(--display); font-weight: 500; color: var(--blue-soft); font-size: 0.8125rem; }
+  .list h2 { font-size: clamp(1.25rem, 2.4vw, 1.5rem); font-weight: 600; line-height: 1.4; }
+  .list p { color: var(--muted); margin-top: 0.3rem; max-width: 40em; }
+  .list a:hover h2, .list a:focus-visible h2 { color: var(--blue-soft); }
+
+  /* Single note */
+  .note { max-width: 40rem; }
+  .note .meta { color: var(--muted); font-size: 0.9375rem; margin-bottom: 0.75rem; }
+  .note .meta b { font-family: var(--display); font-weight: 500; color: var(--blue-soft); margin-right: 0.75rem; }
+  .note h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; }
+  .note .horizon { height: 1px; margin: 1.75rem 0 2.5rem; background: linear-gradient(90deg, var(--blue) 0%, var(--blue-soft) 45%, transparent 100%); box-shadow: 0 0 14px 1px rgba(61, 123, 255, 0.5); }
+  .body { font-size: 1.125rem; line-height: 1.85; }
+  .body > * + * { margin-top: 1.25rem; }
+  .body h2 { font-size: 1.375rem; font-weight: 700; line-height: 1.4; margin-top: 3rem; }
+  .body h3 { font-size: 1.125rem; font-weight: 700; margin-top: 2rem; }
+  .body strong { color: var(--ink); font-weight: 700; }
+  .body a { color: var(--blue-soft); }
+  .body ul, .body ol { padding-left: 1.4rem; }
+  .body li + li { margin-top: 0.4rem; }
+  .body blockquote { border-left: 2px solid var(--blue); padding: 0.25rem 0 0.25rem 1.25rem; font-family: var(--display); font-weight: 300; font-size: 1.25rem; line-height: 1.5; }
+  .body code { font-size: 0.95em; background: rgba(233, 237, 245, 0.08); padding: 0.1em 0.4em; border-radius: 4px; }
+  .body img { max-width: 100%; border-radius: 8px; }
+  .body hr { border: 0; border-top: 1px solid var(--line); }
+  .back { display: inline-block; margin-top: 4rem; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .back:hover, .back:focus-visible { color: var(--ink); border-color: var(--blue); }
+
+
+  @media (max-width: 640px) {
+    .list a { grid-template-columns: 1fr; gap: 0.25rem; }
+    .list .meta b { display: inline; margin-right: 0.75rem; }
+  }
+</style>
+<link rel="stylesheet" href="/redesign.css">
+<link rel="stylesheet" href="/linear.css">
+
+<meta name="description" content="도쿄 여행 사진과 영상으로 릴스 네 편을 만들며 잘못된 구매처를 고치고 예약 메일 장면을 살린 이유를 기록했다.">
+<meta property="og:title" content="기존 사진과 영상으로 인스타 릴스 네 편 만들기 — BINV">
+<meta property="og:description" content="도쿄 여행 사진과 영상으로 릴스 네 편을 만들며 잘못된 구매처를 고치고 예약 메일 장면을 살린 이유를 기록했다.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://binv.ai/read/four-reels-in-one-night">
+<link rel="canonical" href="https://binv.ai/read/four-reels-in-one-night">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "뾰리 계정을 다시 움직이려고 릴스 네 편을 만들었다", "description": "도쿄 여행 사진과 영상으로 릴스 네 편을 만들며 잘못된 구매처를 고치고 예약 메일 장면을 살린 이유를 기록했다.", "datePublished": "2026-11-29", "inLanguage": "ko", "author": {"@type": "Person", "name": "BIN", "url": "https://binv.ai/"}, "mainEntityOfPage": "https://binv.ai/read/four-reels-in-one-night", "image": "https://binv.ai/binv-header.jpg"}</script>
+<style>
+.note .body,.note h1,.continue{overflow-wrap:anywhere;word-break:keep-all}
+.continue{margin:3rem 0 0;border-top:2px solid #345b9d;padding-top:1.4rem}
+.continue h2{font-size:1rem;margin:0 0 .7rem;color:#345b9d}
+.continue a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0;text-decoration:none;border-bottom:1px solid #dce2e9;font-size:1.075rem;line-height:1.55}
+.continue a:hover,.continue a:focus-visible{text-decoration:underline;color:#345b9d}
+.continue span{color:#345b9d}
+</style></head>
+<body>
+
+<header class="wrap bar">
+  <a class="mark" href="/"><img src="/binv-profile.jpg" alt="" width="36" height="36">BINV</a>
+  <nav aria-label="사이트 메뉴">
+    <a href="/now">Now</a>
+    <a href="/ideas">Ideas</a>
+    <a href="/notes" aria-current="page">Notes</a>
+  <a href="/music">Music</a></nav>
+</header>
+
+<main class="wrap" id="main">
+<article class="note" style="padding-top:clamp(3rem,8vw,5rem)">
+<p class="meta"><b>BUILD</b> <time datetime="2026-11-29">2026-11-29</time></p>
+<h1>뾰리 계정을 다시 움직이려고 릴스 네 편을 만들었다</h1><div class="horizon" aria-hidden="true"></div>
+<div class="body"><p>팔로워 55명, 게시물 다섯 개. 아내와 같이 운영하는 가족 계정의 숫자였다. 곧 태어날 아이의 태명을 딴 계정이다.</p>
+<p><strong>새로 찍지 않고, 이미 가진 것만으로 계정을 다시 움직일 수 있을까.</strong></p>
+<p>11월 28일 저녁부터 이튿날 새벽까지 도쿄 여행 원본과 휴대폰 사진첩을 뒤졌다. 아카짱혼포, 마스크팩, 트립트랩, 이삭토스트 순으로 네 편을 만들었다.</p>
+<h2>반응이 온 곳부터 봤다</h2>
+<p>다섯 개 게시물을 다시 열어봤다. 둘이 진짜로 놀라고 웃는 장면에 반응이 눈에 띄었다. 깜짝파티 영상에는 댓글 10개, 젠더리빌 영상에는 좋아요 101개. 두 영상의 게시 조건이 달라 숫자는 소재를 고르는 참고로만 봤다.</p>
+<p>그래서 두 갈래로 가기로 했다. 직접 다녀와서 사 본 출산 준비 정보는 처음 보는 사람을 데려오고, 집에서 찍은 사소한 장면은 다음 편을 보고 싶게 만든다. 재료는 도쿄 태교여행 원본 600개와 휴대폰 사진첩이었다.</p>
+<h2>네 편을 만든 순서</h2>
+<p><strong>아카짱혼포 육아용품.</strong> 반응 좋은 릴스 두 편이 첫 화면에서 추천 개수부터 말하는 걸 보고 구조를 따왔다. 원본 사진에서 가격표를 하나씩 읽었고, 7개로 시작했다가 사진첩을 다시 뒤져 12개로 늘었다. 52.8초 버전을 처음 보는 사람 입장에서 보니 첫 3초에 약속이 사라지고, 첫 상품이 제일 약했다. 순서를 바꾸고 수하물 태그 바코드를 가리고 30초대로 줄였다.</p>
+<p><strong>마스크팩.</strong> 폼폼푸린 마스크팩을 붙이고 카메라를 빤히 보는 10초짜리 영상. 문구는 "여보 나 귀엽지?" 하나. 한 시간 동안 다섯 번 다시 뽑아 밤 10시에 예약했고, 그날 가장 먼저 반응이 왔다.</p>
+<p><strong>트립트랩 운반기.</strong> 일본에서 산 아기 의자를 캐리어에 묶어 들고 온 이야기다. 기억나는 걸 일곱 줄로 적는 데서 시작했다. 편집본은 37개까지 쌓였고 영상은 71초까지 불어났다. 중간에 구매처를 잘못 적은 걸 발견해 전체를 고쳤다. 라라포트 도요스는 후보였고, 실제로 산 곳은 아카짱혼포 긴시초점이었다. 첫 이메일은 자동 회신이었고, 기다린 뒤 받은 답은 예약이 어렵다는 내용이었다. 두 번째 메일을 지웠더니 왜 플랜 B로 갔는지 흐려져 다시 넣고 짧게 넘겼다. 숙소에서 뽁뽁이를 감고 로프로 박스를 캐리어에 묶는 장면에는 시간을 줬다. 포장하는 손이 있어야 큰 상자를 어떻게 옮겼는지 보였다. 54초로 예약 발행했다.</p>
+<p><strong>이삭토스트 소스.</strong> 출국하는 날 공항 면세점에서 산 소스로 집에서 이삭토스트를 흉내 낸 이야기. 처음엔 "이틀 연속 토스트"였는데 약했다. 공항 매대 사진을 붙이자 이야기가 출국하는 날로 거슬러 올라갔다. 도쿄 음식을 0.3초씩 몰아치고 예능 자막을 얹은 버전은 광고처럼 보였다. 크림색과 빨간색 자막 띠를 써봤는데 토스트와 손이 가려졌다. 띠부터 걷어내고, 한 편에서는 가격 그래픽도 뺐다. 10.5초로 줄인 편과 19.5초 브이로그를 비교하니 첫날 피클과 둘째 날 양배추의 차이는 브이로그에서 잘 보였다. "똑같진 않지만 흉내는 꽤 냈다. 그래도 이삭은 가게에서 먹어야 제맛." 편집본 26개, 표지 21장, 스토리보드 23장을 거쳐 19.5초가 됐다.</p>
+<h2>다음 편에도 쓸 기준</h2>
+<p>구매처가 틀린 걸 발견했을 때는 한 장만 고쳐서는 안 됐다. 지도, 후보 화면, 매장에서 산 장면에 같은 이름이 들어가 있었기 때문이다. 토스트에서도 병 라벨을 다시 보고 제품 이름을 소스로 맞췄다. 화면에 한 번 넣은 정보가 어디에 또 쓰였는지 찾아보는 데 시간이 들었다.</p>
+<p>길이를 줄일 때는 그 장면이 뒤에 나올 일을 설명하는지 먼저 봤다. 예약이 어렵다는 메일이 있어야 다른 매장을 찾는 이유가 보였다. 그 컷을 되살리고 빠르게 넘겼다. 토스트는 첫날 피클과 둘째 날 양배추가 보여야 두 번 만들어본 후기가 됐다. 비행기 창밖과 마지막 ‘끝!’ 화면에서 시간을 덜어낼 수 있었다.</p>
+<p>글씨는 휴대폰 화면에서 다시 봤다. 마스크팩에서 남길 말은 “여보 나 귀엽지?” 한 줄이면 충분했다. 토스트의 넓은 자막 띠는 음식과 손을 가려 걷었다. 한 번은 내보낸 영상이 휴대폰에서 열리지 않아 다시 저장했다. 그 뒤로는 표지와 첫 컷을 작게 보고, 마지막 파일도 휴대폰에서 한 번 열어본다.</p>
+<p>아카짱혼포에서 잘 보이게 하고 싶었던 건 제품과 가격표였다. 마스크팩에서 보여주고 싶었던 건 팩을 붙이고도 진지한 표정이었다. 두 편을 연달아 만들고 보니, 이 계정에 무엇을 더 올리고 싶은지가 조금 더 구체적이 됐다. 출산 준비를 하면서 직접 알아본 얘기와 집에서 둘이 웃은 장면을 함께 남기고 싶다.</p>
+<p>다음에 이 영상들을 다시 보면 밤 열한 시에 양배추를 얹던 손이 먼저 기억날 것 같다.</p>
+<p>Build Ideas. Nurture Vision.</p></div>
+<nav class="continue" aria-label="이어서 보기"><h2>이어서 보기</h2><a href="/read/after-posting-reedit">올린 다음에 다시 만든 것들<span aria-hidden="true">→</span></a><a href="/read/december-2026">12월 회고 · 17초짜리 릴스를 다시 열어 본 이유<span aria-hidden="true">→</span></a><a href="/ideas">아이디어가 자라는 과정 보기<span aria-hidden="true">→</span></a></nav>
+<a class="back" href="/notes">모든 기록 보기</a></article></main>
+<footer>
+  <div class="wrap">
+    <span>BINV — Build Ideas. Nurture Vision.</span>
+    <a href="mailto:hello@binv.ai">hello@binv.ai</a>
+  </div>
+</footer>
+</body></html>
