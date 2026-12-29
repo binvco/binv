@@ -10,7 +10,7 @@ fetch('/binv-data.json', {cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.sta
  if(Array.isArray(data.ideas))['seed','growing','building','built'].forEach((status,i)=>{document.querySelectorAll('.flow-stage b')[i].textContent=data.ideas.filter(x=>x.status===status).length;});
  if(Array.isArray(data.notes)){
   const box=document.querySelector('.paper .wrap');box.querySelectorAll('.note-row').forEach(e=>e.remove());
-  data.notes.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,3).forEach(n=>{
+  data.notes.filter(n=>!['after-posting-reedit','music-from-lyrics-to-release'].includes(n.slug)).sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,3).forEach(n=>{
    const a=make('a');a.className='note-row';a.href='/notes?n='+encodeURIComponent(n.slug);
    const meta=make('small'),time=make('time',n.date);time.dateTime=n.date;meta.append(make('b',n.series),time);
    const body=make('div');body.append(make('h3',n.title),make('p',n.summary));const arrow=make('span','');arrow.className='arrow';arrow.setAttribute('aria-hidden','true');a.append(meta,body,arrow);box.append(a);
