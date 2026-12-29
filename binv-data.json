@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "now": {
     "building": [
       "BINV OS — 콘텐츠와 성과, 할 일을 한 화면에서 보는 나만의 운영 화면",
@@ -14,7 +14,7 @@
       "대표작 하나는 정했다. 남은 두 개는 무엇이 될까?"
     ],
     "creating": [
-      "BINV YouTube 짧은 영상 두 편 — 음악 영상 「주황불」은 공개, 작업 이야기 한 편은 공개 전"
+      "BINV YouTube 짧은 영상 두 편 — 「주황불」과 「AI가 받아쓴 제일 웃긴 대사를 버린 이유」 공개"
     ]
   },
   "notes": [
@@ -72,8 +72,8 @@
     {
       "title": "BINV YouTube 제작기",
       "status": "building",
-      "note": "작업하면서 내린 판단을 짧은 영상으로 옮기기. 첫 편을 완성했고 아직 공개 전이다. 함께 만든 음악 영상 「주황불」을 먼저 공개했다.",
-      "link": "https://youtube.com/shorts/iSuTC1R8uQ8",
+      "note": "작업하면서 내린 판단을 짧은 영상으로 옮기기. 첫 편을 공개했다.",
+      "link": "https://youtube.com/shorts/uvQ4_3r3lzk",
       "tags": [
         "YouTube",
         "Content"
