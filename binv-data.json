@@ -186,70 +186,100 @@
     {
       "title": "네 바보입니다",
       "subtitle": "Yes, Four Fools · ver. Friend",
+      "released": "2026-10-07",
+      "collection": "일상과 감정",
       "videoId": "xegZormTrEU"
     },
     {
       "title": "널 떠올리면 별",
       "subtitle": "A Star When I Think of You",
+      "released": "2026-11-22",
+      "collection": "일상과 감정",
       "videoId": "2b_e_Eg4esU"
     },
     {
       "title": "주황불",
       "subtitle": "Amber Light",
+      "released": "2026-11-12",
+      "collection": "일상과 감정",
       "videoId": "yRGt11etyy4",
       "thumbnail": "/music-amber-thumbnail.jpg"
     },
     {
       "title": "안녕 뾰리야",
       "subtitle": "HEY PPYORI",
+      "released": "2026-10-05",
+      "collection": "가족의 순간",
       "videoId": "APj9rFiSQ6E"
     },
     {
       "title": "들어주소서",
+      "released": "2026-10-06",
+      "collection": "기도와 묵상",
       "videoId": "e7eJ7cTwT4s"
     },
     {
       "title": "너는 어때",
+      "released": "2026-10-05",
+      "collection": "일상과 감정",
       "videoId": "sIZYNPg20N0"
     },
     {
       "title": "망해도 너야",
+      "released": "2026-10-06",
+      "collection": "일상과 감정",
       "videoId": "qT5PqWNbr6I"
     },
     {
       "title": "오늘도 주님의 사랑을",
+      "released": "2026-10-07",
+      "collection": "기도와 묵상",
       "videoId": "f97QDjUDr5g"
     },
     {
       "title": "버텨끄떡없어",
+      "released": "2026-10-08",
+      "collection": "일상과 감정",
       "videoId": "q_v5v-W3QYk"
     },
     {
       "title": "칸파이",
       "subtitle": "Kanpai",
+      "released": "2026-10-08",
+      "collection": "일상과 감정",
       "videoId": "9Ft00ibiKeA"
     },
     {
       "title": "왔으면 됐어",
+      "released": "2026-10-05",
+      "collection": "일상과 감정",
       "videoId": "bDQVV9A2w7c"
     },
     {
       "title": "그냥 불러",
+      "released": "2026-10-05",
+      "collection": "일상과 감정",
       "videoId": "Tb6-KUfGMIc"
     },
     {
       "title": "말다",
       "subtitle": "Martha",
+      "released": "2026-10-18",
+      "collection": "일상과 감정",
       "videoId": "HhTYJCVh8Kk",
       "kind": "audio"
     },
     {
       "title": "뾰리랑서울데이트",
+      "released": "2026-12-03",
+      "collection": "가족의 순간",
       "videoId": "hCW0EPcG6mI",
       "kind": "audio"
     },
     {
       "title": "뾰리업고튀어",
+      "released": "2026-12-09",
+      "collection": "가족의 순간",
       "videoId": "XoWSPx92wG0",
       "kind": "audio"
     }
